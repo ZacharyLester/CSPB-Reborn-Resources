@@ -4,4 +4,49 @@
 	<on event="show" do="set:cl_lobby_zoom=0"/>
 	<define name="store-mode" value="shop"/>
 	<include src="resource/ui/store-common.xml"/>
+
+	<!-- Shopping cart: duration picker for weapons / characters.
+	     Shown by C++ (UiXmlStore.cpp Buy), filled from the ui_buy_* cvars (Store.cpp). -->
+	<panel tag="cart" x="0" y="0" w="-1" h="-1" hidden="true">
+		<!-- dim layer, also swallows clicks meant for the shop behind -->
+		<tile text="" x="0" y="0" w="-1" h="-1" fill="#000000B0" hover-fill="#000000B0" border="#00000000"/>
+
+		<panel x="-680" y="130" w="600" h="380">
+			<rect x="0" y="0" w="600" h="380" fill="${c-panel}" border="${c-line}"/>
+			<rect x="0" y="0" w="600" h="34" fill="#0A2A5A" border="${c-accent}"/>
+			<label text="Shopping Cart" x="12" y="8" w="300" h="18" align="left" color="${c-text}"/>
+
+			<label text="Item List"  x="16"  y="46" w="200" h="18" align="left" charsize="small" color="${c-dim}"/>
+			<label text="Price Info" x="300" y="46" w="200" h="18" align="left" charsize="small" color="${c-dim}"/>
+
+			<picture cvar="ui_buy_image" x="16" y="70" w="262" h="110"/>
+			<value cvar="ui_buy_name" x="16" y="188" w="270" h="20" align="left" color="${c-hover}"/>
+
+			<tile align="center" text-cvar="ui_buy_l0" cvar="ui_buy_sel" value="0" x="300" y="70" w="284" h="34" onclick="call:store.buysel 0"/>
+			<tile align="center" text-cvar="ui_buy_l1" cvar="ui_buy_sel" value="1" x="300" y="110" w="284" h="34" onclick="call:store.buysel 1"/>
+			<tile align="center" text-cvar="ui_buy_l2" cvar="ui_buy_sel" value="2" x="300" y="150" w="284" h="34" onclick="call:store.buysel 2"/>
+			<tile align="center" text-cvar="ui_buy_l3" cvar="ui_buy_sel" value="3" x="300" y="190" w="284" h="34" onclick="call:store.buysel 3"/>
+
+			<!-- cost / balance strip -->
+			<rect x="16"  y="240" w="184" h="22" fill="#9C2B2B" border="${c-line}"/>
+			<label text="Cost" x="16" y="243" w="184" h="16" charsize="small" color="${c-text}"/>
+			<rect x="208" y="240" w="184" h="22" fill="#1E5FB4" border="${c-line}"/>
+			<label text="Balance Now" x="208" y="243" w="184" h="16" charsize="small" color="${c-text}"/>
+			<rect x="400" y="240" w="184" h="22" fill="#1F8A4C" border="${c-line}"/>
+			<label text="Balance After" x="400" y="243" w="184" h="16" charsize="small" color="${c-text}"/>
+
+			<rect x="16"  y="262" w="184" h="40" fill="${c-well}" border="${c-line}"/>
+			<value cvar="ui_buy_cost"  default="0" format="{}" thousands="true" x="16"  y="272" w="184" h="20" charsize="small" color="${c-text}"/>
+			<rect x="208" y="262" w="184" h="40" fill="${c-well}" border="${c-line}"/>
+			<value cvar="ui_buy_bal"   default="0" format="{}" thousands="true" x="208" y="272" w="184" h="20" charsize="small" color="${c-text}"/>
+			<rect x="400" y="262" w="184" h="40" fill="${c-well}" border="${c-line}"/>
+			<value cvar="ui_buy_after" default="0" format="{}" thousands="true" x="400" y="272" w="184" h="20" charsize="small" color="${c-text}"/>
+
+			<value cvar="ui_buy_err" x="16" y="316" w="280" h="18" align="left" charsize="small" color="#FF6B6B"/>
+
+			<tile align="center" text="Accept" enabled-cvar="ui_buy_ok" x="312" y="328" w="132" h="40"
+			      fill="${c-accent}" hover-fill="${c-hover}" border="${c-hover}" onclick="call:store.buyok"/>
+			<tile align="center" text="Cancel" x="452" y="328" w="132" h="40" onclick="call:store.buyclose"/>
+		</panel>
+	</panel>
 </menu>
