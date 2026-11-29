@@ -1,10 +1,10 @@
 #apk 14 https://github.com/ZacharyLester/CSPB-Reborn-Resources/releases/latest
-2955792:051b200f411b6e178fdee7feac9adc37 cstrike/arm64-v8a/libclient.so
+2972176:af9a4abdcd92ee338abbce0eb0116692 cstrike/arm64-v8a/libclient.so
 960176:c1a66c2e6be459a0f8df4ec8312423fb cstrike/arm64-v8a/libmenu.so
-4465920:c32765b687ecaae51f52d708b1fd83b4 cstrike/arm64-v8a/libserver.so
-2052912:2f363462238d6141c4d94732b7ad62d3 cstrike/armeabi-v7a/libclient.so
+4474112:f0e0456da93272bf79cf54ddf5a2b960 cstrike/arm64-v8a/libserver.so
+2052912:326d0ea1614aadebfbe3d6e885d108d2 cstrike/armeabi-v7a/libclient.so
 620424:8ba152c9894ca5c4f447ac8eacba4fd0 cstrike/armeabi-v7a/libmenu.so
-2797896:cae2d4746f225b9fb6698abd85166063 cstrike/armeabi-v7a/libserver.so
+2801992:b029ce16e8bbc533df239a73d29f6e47 cstrike/armeabi-v7a/libserver.so
 12532:c4db857c01050da289463f29e7a2b114 cstrike/delta.lst
 3207356:b1c6a91e2d41430dcffed1e8e501f0e3 cstrike/downloaded/DSquad_Textures.wad
 48456:400ca686fc962aa9265a7e674cef4235 cstrike/downloaded/ajawad.wad
