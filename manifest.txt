@@ -659,11 +659,17 @@
 989764:6a929ffcfb7930e1e722ec78ab19cef9 cstrike/models/player/bella_rangda/Bella_Rangda.mdl
 1137656:1aa04e243d05ad3853efe018953dafaa cstrike/models/player/bella_ww2/Bella_WW2.mdl
 1323136:dad78736fcadac39466c6aa2a51f7383 cstrike/models/player/chou_fbi/Chou_FBI.mdl
+79200:e5236295d0924ff6c0b9b769e35a781c cstrike/models/player/chou_fbi/Chou_FBI.wgt
 1058840:511b520beb4a561fc1cdaa3a59c51419 cstrike/models/player/chou_halloweennurse/Chou_HalloweenNurse.mdl
+79688:60032d8bdce10adcb225a864e02f20b9 cstrike/models/player/chou_halloweennurse/Chou_HalloweenNurse.wgt
 733988:56c9140c587f1d5e63e72a336e108fe2 cstrike/models/player/chou_invasion/Chou_Invasion.mdl
+165920:c88731dc9066c31f107748c82e0c3115 cstrike/models/player/chou_invasion/Chou_Invasion.wgt
 927144:1551cbcf681fa3794819d455a93af209 cstrike/models/player/chou_mintchoco/Chou_MintChoco.mdl
+77168:4ea6ce4f608e30211f5a766a3ccebc99 cstrike/models/player/chou_mintchoco/Chou_MintChoco.wgt
 521312:05571eef0b1ea49d53eb8a03de7eee3d cstrike/models/player/chou_pocong/Chou_Pocong.mdl
+63544:1a93eca86c9bb543dd51c6d17b573785 cstrike/models/player/chou_pocong/Chou_Pocong.wgt
 933832:0c7a52baeecee6d6844788224b39cccb cstrike/models/player/chou_ww2/Chou_WW2.mdl
+86016:771ad2f254400ace78efeec4aa75099e cstrike/models/player/chou_ww2/Chou_WW2.wgt
 1034060:59c2382478eb8333a8e5891c9df5077c cstrike/models/player/dfox_hitman/DFox_Hitman.mdl
 737920:4319ec6b35160109a403bc8ed3bd3a51 cstrike/models/player/gign/gign.mdl
 445428:85e7396d22262c4a611ab15cd489436e cstrike/models/player/gsg9/gsg9.mdl
