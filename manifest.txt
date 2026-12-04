@@ -3,7 +3,7 @@
 968368:c9a66d9cb2a80eb7aee8102e8c4188ed cstrike/arm64-v8a/libmenu.so
 4511176:75d978c80b0966e843e245fa80f4e39a cstrike/arm64-v8a/libserver.so
 2077560:10d318ece70e27da2ea54cbaed434173 cstrike/armeabi-v7a/libclient.so
-624520:4f893f2cfdb5667f76500119c6a56f33 cstrike/armeabi-v7a/libmenu.so
+624520:58bd1cc10e72ef0c9790d48d58c25fb0 cstrike/armeabi-v7a/libmenu.so
 2822596:e2db44ef73a2ba204f55111e06355665 cstrike/armeabi-v7a/libserver.so
 12532:c4db857c01050da289463f29e7a2b114 cstrike/delta.lst
 88:d38c76d46e215023f26f4c849a814937 cstrike/downloaded/apkreq.txt
