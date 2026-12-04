@@ -92,7 +92,6 @@
 213632:aa12680623f5e418fa7843e9e15cd718 cstrike/downloaded/sound/music/turncrank_flash.mp3
 439646:1988cf8ce07a2945cdfd05d29f7aef26 cstrike/downloaded/sound/music/turncrank_success.mp3
 644:df3d2ccd692da88a8d480788a13ce056 cstrike/gameinfo.txt
-3521:eb16082aeffc0d6fb6b6e66c8e4468bb cstrike/gamesettings.cfg
 11358:3b83ef96387f14655fc854ddc3c6bd57 cstrike/gfx/LICENSE.txt
 4420:90fe6625444a54b5c0cdb71fc4d5007e cstrike/gfx/OFL.txt
 1045720:80ba139eae9f6344f167e76b7a0474c8 cstrike/gfx/arial.ttf
@@ -572,9 +571,7 @@
 290518:702f9bafab13f0321603c53909767195 cstrike/gfx/vgui/wpn_icon/weapon_xm2010.png
 77292:34507d0448e0e95c72380191e01de14b cstrike/gfx/zrnic rg.ttf
 37819:7c9664c51c92b0a4e2770691058dfe2a cstrike/halflife-cs.fgd
-1586:ea990a55ae0ffb7136d43309a031b241 cstrike/keyboard.cfg
 354:1dadc43cb13c0e3faf12185034afeb9a cstrike/liblist.gam
-429:04d3a46043440763d710b87923e2afa8 cstrike/listenserver.cfg
 183:e9f7229267fdbe08e1224dc4b3db46e6 cstrike/mapcycle.txt
 143:6bfcc1851e886ab93a2926d184139c42 cstrike/maps.lst
 313180:b3756da3a8f896cde47d7c056992cac6 cstrike/media/PB_15Ver_Error.wav
@@ -724,7 +721,6 @@
 85160:939c4e0b8ec6744a35c815755ab3b5bb cstrike/models/w_miniaxe.mdl
 317776:2c70aa039f543bf016ddb2462a6c2e44 cstrike/models/w_special_1.mdl
 697:c9f5734a0dd790d1e92f3365e4b83e18 cstrike/motd.txt
-674:d2b2d115f57bc54747502d140f5cc2a5 cstrike/opengl.cfg
 1550:59884a76b2229c7677ab89ab77655f5c cstrike/rebuy.txt
 176790:847da03ac28036a0a6ed3d453e05a312 cstrike/resource/cstrike_english.txt
 1045720:80ba139eae9f6344f167e76b7a0474c8 cstrike/resource/font/arial.ttf
@@ -825,7 +821,6 @@
 13868:26e9eb1495ae86e1d7ae5cd0bd9edd06 cstrike/resource/zombi/zombietype_witchzb.tga
 262188:3ff280215c9817b4295f49a3803d92c1 cstrike/resource/zombi/zombihiding.tga
 262188:92f77b21954e4e060bb52345efd8b9e7 cstrike/resource/zombi/zombispeedup.tga
-465:2faafec6a708ba5ba2b319a435333a28 cstrike/server.cfg
 2772:0ce67102c9e57758a9ff8dd4acb50ab7 cstrike/settings.scr
 12145:f9968cae6f20b6c4c53f1df164c47fc2 cstrike/sound/materials.txt
 3232:43ab95a641dec43c0ccdb790b29052c4 cstrike/sound/sentences.txt
@@ -855,7 +850,6 @@
 43:c436559cf4f96a9e61eb79c6d8742e12 cstrike/steam.inf
 2:d3d9446802a44259755d38e6d163e820 cstrike/steam_appid.txt
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
-4940:aaa4d2cd3a0bcf6c1d18db7556c2173b cstrike/touch.cfg
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 406:689012cb75465f877a1e1270d09a060f cstrike/video.cfg
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
