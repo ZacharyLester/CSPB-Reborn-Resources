@@ -1,6 +1,6 @@
 #apk 14 https://github.com/ZacharyLester/CSPB-Reborn-Resources/releases/latest
 2980496:01a06338d35a098e9a4c45764445263d cstrike/arm64-v8a/libclient.so
-968368:c9a66d9cb2a80eb7aee8102e8c4188ed cstrike/arm64-v8a/libmenu.so
+968368:07b4dc3ba2ade5cb5419115523d1dcaf cstrike/arm64-v8a/libmenu.so
 4511176:75d978c80b0966e843e245fa80f4e39a cstrike/arm64-v8a/libserver.so
 2077560:10d318ece70e27da2ea54cbaed434173 cstrike/armeabi-v7a/libclient.so
 624520:58bd1cc10e72ef0c9790d48d58c25fb0 cstrike/armeabi-v7a/libmenu.so
