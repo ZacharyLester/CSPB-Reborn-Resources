@@ -607,5 +607,5 @@
 58528446:b57d5bb011b5efadae96f39119daabc8 cstrike/sprites.pak
 21626:8f26f8dcc92389118ea3272c0ed81e60 cstrike/sprites/muzzleflash1.spr
 37754:9ebf18096d0c7044d69245d6ca2315d8 cstrike/sprites/muzzleflash_silencer.spr
-2848216:dd4bc52604adc172ae195110c2c8448c engine/arm64-v8a/libxash.so
-1924352:6ee03e585ded0d567dcdf9a9b4c53fa0 engine/armeabi-v7a/libxash.so
+2864600:4a6f63b9d62ae62848b65edf4e8b1338 engine/arm64-v8a/libxash.so
+1928448:bb902ca4c74dbd04efc842a46be3b3c8 engine/armeabi-v7a/libxash.so
