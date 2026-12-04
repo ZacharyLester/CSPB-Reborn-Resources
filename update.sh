@@ -28,10 +28,16 @@ if [ "$APK_BUILD" -gt 0 ]; then
 	echo "#apk $APK_BUILD $APK_URL" >> manifest.txt
 fi
 
+# everything the game needs comes from the repo (nothing is bundled in the APK):
+# every folder in ROOTS is scanned completely, minus the EXCLUDE patterns.
+# Add a root folder here if the game needs more (e.g. valve), add a ! line for files that must NOT be shipped.
+ROOTS="engine cstrike"
+
 {
-	find engine cstrike/downloaded cstrike/gfx/vgui cstrike/models cstrike/resource/ui \
-		cstrike/sound cstrike/sprites cstrike/arm64-v8a cstrike/armeabi-v7a -type f 2>/dev/null
-	find cstrike -maxdepth 1 -type f \( -name '*.pak' -o -name 'delta.lst' \)
+	find $ROOTS -type f \
+		! -name 'config.cfg' ! -name 'cs_acc.dat' ! -name 'cs_dev.key' \
+		! -name '*.log' ! -name '*.tmp' ! -name '*.bak' ! -name '.gitkeep' ! -name '.DS_Store' \
+		! -path '*/.git/*' ! -path '*/save/*' ! -path '*/logs/*' 2>/dev/null
 } | sort | while IFS= read -r f
 do
 	h=$(md5sum "$f")
