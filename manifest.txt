@@ -553,6 +553,7 @@
 8858:a2185a205eed416498118cc3278afcd7 cstrike/gfx/vgui/wpn_icon/weapon_fangblade.png
 3992:a54113771300e0c6ce0caedd088333c4 cstrike/gfx/vgui/wpn_icon/weapon_flashbang.png
 7796:19d32dac4c21b0bec0cf47c32d22a548 cstrike/gfx/vgui/wpn_icon/weapon_gh5007.png
+6849:067b268abb73368a2a010acdd1033701 cstrike/gfx/vgui/wpn_icon/weapon_glock18.png
 7553:c24fe34d5b683c32a74b489b54f59c95 cstrike/gfx/vgui/wpn_icon/weapon_k1.png
 7374:fe3c5fba828696314843e0a785e1d820 cstrike/gfx/vgui/wpn_icon/weapon_k2.png
 4151:5a0f2ce1a102563cdd91dd2a5e0a0c73 cstrike/gfx/vgui/wpn_icon/weapon_k400.png
