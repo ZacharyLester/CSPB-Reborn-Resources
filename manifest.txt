@@ -777,3 +777,358 @@
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
 2872792:71bb3f6dfced9ddfe385f466d7efa366 engine/arm64-v8a/libxash.so
 1928448:9a79c5a00bc5ed50a6ef7ab2218cfe73 engine/armeabi-v7a/libxash.so
+1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
+1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
+1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
+1301:cae0798df0944119e9ce8d62f47101c4 valve/1600_textscheme.txt
+2089:86d8fff58117a4a9542153f4aeff4a92 valve/640_textscheme.txt
+1300:2770e1067fd8ac9d7cef78a51260bae9 valve/800_textscheme.txt
+566:c1affbd62f30e10bc18c0e7feca9fc01 valve/GameServerConfig.vdf
+19:b8204d4456ceac8cf5c36c2a7ad10d6d valve/autoexec.cfg
+129636:06d662404f9d25b21b4218088c66680c valve/cached.wad
+549:cd132bc1efe8c145c2d9f0fef0ce5f9c valve/credits.txt
+924840:72918552c9e1c8f19fb5667eb06b171f valve/decals.wad
+1905:05c06bb2f46283b8a89722d958f5caef valve/default.cfg
+12676:6ebc37fd18f8199209687518f4c5e47f valve/delta.lst
+104034:ffac10d555a864f16de86928ac5025c4 valve/fonts.wad
+185830:c025341d4ebda78954e29f760a7fd7c4 valve/game.icns
+4710:f02c1d45a1a86f5d60ce9e310e24d144 valve/game.ico
+1593:aefbbd8023f2a2f7f38f7773a2b20032 valve/game.tga
+542:8ade4d2d2966cf2f8541b0d35e05fb77 valve/gameinfo.txt
+86608:4aa832b05c000366fcc03467a5875d44 valve/gfx.wad
+16385:57cdbd1f577fb451c306cae03a9159a9 valve/gfx/colormap.lmp
+64778:3fe562546e68c9a9ef3c69bbe88e4e87 valve/gfx/conback.lmp
+17464:dbd85cea661784e2c31ab40dc6d66ed3 valve/gfx/lambda.bmp
+65078:458c6e4b475d0330bf0548e9efd2063f valve/gfx/palette.bmp
+768:5fb93560c8ae637ba463d084b0ec505e valve/gfx/palette.lmp
+1864:7b132be657a5e917620d004df0c93330 valve/gfx/shell/kb_act.lst
+1060:8a8350c4d152281523f6ed45c4efefbd valve/gfx/shell/kb_def.lst
+9506:e2695474c78e05b7695abce361674de5 valve/gfx/shell/kb_keys.lst
+1563:edc7f9e9845cc0b25c44ecd23c5289d6 valve/gfx/vgui/1024_arrowdown.tga
+1563:b475b6edb4515a1f9a5c746aa524a6fd valve/gfx/vgui/1024_arrowleft.tga
+1563:7ae83038f5214eda00fa8d22ccbe2594 valve/gfx/vgui/1024_arrowright.tga
+1563:d607198625e03d228be0276abec09e6c valve/gfx/vgui/1024_arrowup.tga
+2348:6deae390d10e5faef07cb793138a4ea2 valve/gfx/vgui/1024_timer.tga
+1563:cd89fd0107ed6c76e1fd0e9c11ec4617 valve/gfx/vgui/1152_arrowdown.tga
+1563:6e3a6f819835ed86d2482dde1977edca valve/gfx/vgui/1152_arrowleft.tga
+1563:a42119bb4749b3951b240c36a8d04abc valve/gfx/vgui/1152_arrowright.tga
+1563:2bd62a8772833f2d5450db895d664e61 valve/gfx/vgui/1152_arrowup.tga
+2348:6deae390d10e5faef07cb793138a4ea2 valve/gfx/vgui/1152_timer.tga
+1563:cd89fd0107ed6c76e1fd0e9c11ec4617 valve/gfx/vgui/1280_arrowdown.tga
+1563:6e3a6f819835ed86d2482dde1977edca valve/gfx/vgui/1280_arrowleft.tga
+1563:a42119bb4749b3951b240c36a8d04abc valve/gfx/vgui/1280_arrowright.tga
+1563:2bd62a8772833f2d5450db895d664e61 valve/gfx/vgui/1280_arrowup.tga
+2348:6deae390d10e5faef07cb793138a4ea2 valve/gfx/vgui/1280_timer.tga
+1563:3ba8009f5fe7d44a44085581bf452fb7 valve/gfx/vgui/1600_arrowdown.tga
+1563:aace3f2394f8de3358e8830c8a38a2bc valve/gfx/vgui/1600_arrowleft.tga
+1563:3498dbc609accf33f9176f35683e9ad8 valve/gfx/vgui/1600_arrowright.tga
+1563:7de26bb1432749154d7b7934a6aa6fc1 valve/gfx/vgui/1600_arrowup.tga
+4140:8db670d55d945ddc8c58813d5c2bd1ab valve/gfx/vgui/1600_timer.tga
+1563:3ba8009f5fe7d44a44085581bf452fb7 valve/gfx/vgui/1920_arrowdown.tga
+1563:aace3f2394f8de3358e8830c8a38a2bc valve/gfx/vgui/1920_arrowleft.tga
+1563:3498dbc609accf33f9176f35683e9ad8 valve/gfx/vgui/1920_arrowright.tga
+1563:7de26bb1432749154d7b7934a6aa6fc1 valve/gfx/vgui/1920_arrowup.tga
+4140:8db670d55d945ddc8c58813d5c2bd1ab valve/gfx/vgui/1920_timer.tga
+1563:7c2e90b8793df88727a00b38f20fe5d5 valve/gfx/vgui/640_arrowdown.tga
+1563:a2ab48d4f11c9a3f89137d8593b8727f valve/gfx/vgui/640_arrowleft.tga
+1563:f7035af9a5f4f627998433e6a063e76d valve/gfx/vgui/640_arrowright.tga
+1563:9a236bd4e3a85b8039286a780168c290 valve/gfx/vgui/640_arrowup.tga
+32812:15359fe77141658cd681e6ca6129deae valve/gfx/vgui/640_banner.tga
+24620:1d557d5a9c2b0a99716afc35591b5c9b valve/gfx/vgui/640_banner_small.tga
+1068:087848e8227e28a13e971407dc680aad valve/gfx/vgui/640_checked.tga
+1068:659c6c7da1222e361b5ccdfd8072cfaa valve/gfx/vgui/640_scoreboardtracker.tga
+707:1134e764254830e9339c3a744fae9967 valve/gfx/vgui/640_speaker1.tga
+751:a256565e34a5fa5713325115b07ec4a1 valve/gfx/vgui/640_speaker2.tga
+835:2f2bc4c52c9bdb09aac821e3184d8fb9 valve/gfx/vgui/640_speaker3.tga
+973:7bcac5bdda1556df0820a642e4ad9848 valve/gfx/vgui/640_speaker4.tga
+1068:1926ecbcf1b403f0c4a30426ea74276c valve/gfx/vgui/640_timer.tga
+1068:ff766a85710836d5ce980746349d873f valve/gfx/vgui/640_unchecked.tga
+1068:b336ed0c3c775dcc28d1eec235954dd1 valve/gfx/vgui/640_voiceblocked.tga
+1563:7c2e90b8793df88727a00b38f20fe5d5 valve/gfx/vgui/800_arrowdown.tga
+1563:a2ab48d4f11c9a3f89137d8593b8727f valve/gfx/vgui/800_arrowleft.tga
+1563:f7035af9a5f4f627998433e6a063e76d valve/gfx/vgui/800_arrowright.tga
+1563:9a236bd4e3a85b8039286a780168c290 valve/gfx/vgui/800_arrowup.tga
+1068:1926ecbcf1b403f0c4a30426ea74276c valve/gfx/vgui/800_timer.tga
+300:fda6ef4b422b219dc5fc23519cd9f05b valve/gfx/vgui/arrowdown.tga
+300:feb6699a2bb618db3930cdb3a22de299 valve/gfx/vgui/arrowup.tga
+551:c1aa72685ddaa26dabf2bad92c13aab7 valve/gfx/vgui/checked.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1024_Briefing Text.tga
+35198:46f3cc3d5ca0f0e80d30ec38a3ed9702 valve/gfx/vgui/fonts/1024_CommandMenu Text.tga
+35198:46f3cc3d5ca0f0e80d30ec38a3ed9702 valve/gfx/vgui/fonts/1024_Primary Button Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1024_Scoreboard Small Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1024_Scoreboard Text.tga
+42198:277585b15795e85bc33d82eac7c90cb1 valve/gfx/vgui/fonts/1024_Scoreboard Title Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1024_Team Info Text.tga
+42198:277585b15795e85bc33d82eac7c90cb1 valve/gfx/vgui/fonts/1024_Title Font.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1152_Briefing Text.tga
+35198:46f3cc3d5ca0f0e80d30ec38a3ed9702 valve/gfx/vgui/fonts/1152_CommandMenu Text.tga
+35198:46f3cc3d5ca0f0e80d30ec38a3ed9702 valve/gfx/vgui/fonts/1152_Primary Button Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1152_Scoreboard Small Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1152_Scoreboard Text.tga
+52103:293f79e66c740942a2d7136b03ba42dd valve/gfx/vgui/fonts/1152_Scoreboard Title Text.tga
+34523:bca82506d597eed9b5507ff7ba16567b valve/gfx/vgui/fonts/1152_Team Info Text.tga
+52103:293f79e66c740942a2d7136b03ba42dd valve/gfx/vgui/fonts/1152_Title Font.tga
+41058:910e7f920f59348e20f787d9240fe2a7 valve/gfx/vgui/fonts/1280_Briefing Text.tga
+41418:4ed17a87a346560272c439dd5fc8da67 valve/gfx/vgui/fonts/1280_CommandMenu Text.tga
+41418:4ed17a87a346560272c439dd5fc8da67 valve/gfx/vgui/fonts/1280_Primary Button Text.tga
+41058:910e7f920f59348e20f787d9240fe2a7 valve/gfx/vgui/fonts/1280_Scoreboard Small Text.tga
+41058:910e7f920f59348e20f787d9240fe2a7 valve/gfx/vgui/fonts/1280_Scoreboard Text.tga
+59678:950ce4f2583aab6854f2f3daf43d275a valve/gfx/vgui/fonts/1280_Scoreboard Title Text.tga
+41058:910e7f920f59348e20f787d9240fe2a7 valve/gfx/vgui/fonts/1280_Team Info Text.tga
+59678:950ce4f2583aab6854f2f3daf43d275a valve/gfx/vgui/fonts/1280_Title Font.tga
+46553:d3d6c70dd23590745a0f691c28f88848 valve/gfx/vgui/fonts/1600_Briefing Text.tga
+45523:ec8766ea06b999dab276c2ed85397067 valve/gfx/vgui/fonts/1600_CommandMenu Text.tga
+45523:ec8766ea06b999dab276c2ed85397067 valve/gfx/vgui/fonts/1600_Primary Button Text.tga
+46553:d3d6c70dd23590745a0f691c28f88848 valve/gfx/vgui/fonts/1600_Scoreboard Small Text.tga
+46553:d3d6c70dd23590745a0f691c28f88848 valve/gfx/vgui/fonts/1600_Scoreboard Text.tga
+71208:a80b9ae2ceb6fd94580f6bc1ee9a24cd valve/gfx/vgui/fonts/1600_Scoreboard Title Text.tga
+46553:d3d6c70dd23590745a0f691c28f88848 valve/gfx/vgui/fonts/1600_Team Info Text.tga
+71208:a80b9ae2ceb6fd94580f6bc1ee9a24cd valve/gfx/vgui/fonts/1600_Title Font.tga
+39288:f711700cc12aad00b68675859e102dfa valve/gfx/vgui/fonts/640_Basic Text.tga
+25378:07306c3fa68e4b5bb4fd4da515adfdc1 valve/gfx/vgui/fonts/640_Briefing Text.tga
+25518:ebc1b6a271bf99cdadc78dae5e9a29c4 valve/gfx/vgui/fonts/640_CommandMenu Text.tga
+25518:ebc1b6a271bf99cdadc78dae5e9a29c4 valve/gfx/vgui/fonts/640_Primary Button Text.tga
+25378:07306c3fa68e4b5bb4fd4da515adfdc1 valve/gfx/vgui/fonts/640_Scoreboard Small Text.tga
+25378:07306c3fa68e4b5bb4fd4da515adfdc1 valve/gfx/vgui/fonts/640_Scoreboard Text.tga
+25518:ebc1b6a271bf99cdadc78dae5e9a29c4 valve/gfx/vgui/fonts/640_Scoreboard Title Text.tga
+28483:8148e0f0a6679ced3ca04fd6c258d478 valve/gfx/vgui/fonts/640_Team Info Text.tga
+41498:225ae4b9f838e7b3ca5f31e02558f038 valve/gfx/vgui/fonts/640_Title Font.tga
+28483:8148e0f0a6679ced3ca04fd6c258d478 valve/gfx/vgui/fonts/800_Briefing Text.tga
+28308:a06ae3f8fe07c419b05e2c803d14997d valve/gfx/vgui/fonts/800_CommandMenu Text.tga
+28308:a06ae3f8fe07c419b05e2c803d14997d valve/gfx/vgui/fonts/800_Primary Button Text.tga
+28483:8148e0f0a6679ced3ca04fd6c258d478 valve/gfx/vgui/fonts/800_Scoreboard Small Text.tga
+28483:8148e0f0a6679ced3ca04fd6c258d478 valve/gfx/vgui/fonts/800_Scoreboard Text.tga
+33123:83ef93fbf76ba9b12d9d14eef027ebff valve/gfx/vgui/fonts/800_Scoreboard Title Text.tga
+28483:8148e0f0a6679ced3ca04fd6c258d478 valve/gfx/vgui/fonts/800_Team Info Text.tga
+45523:ec8766ea06b999dab276c2ed85397067 valve/gfx/vgui/fonts/800_Title Font.tga
+1452:267e5c9dce7a015b5e66887969d42115 valve/gfx/vgui/icntlk_ban.tga
+1452:9819efc1e573f1f5c88d8abd17b1c0e1 valve/gfx/vgui/icntlk_nottalking.tga
+4140:b060f73f12e03a01db8ccea7e0d4825c valve/gfx/vgui/icntlk_pl.tga
+1452:75d0da361a962fd912d3574a81bf0214 valve/gfx/vgui/icntlk_squelch.tga
+4140:cc429ce04667aca96ed795c7f4f8eff1 valve/gfx/vgui/icntlk_sv.tga
+1452:adea457a675dca4f5f799083c8dc6127 valve/gfx/vgui/icntlk_talking.tga
+1068:82430bfa895fb36af2fa458d06dbc19a valve/gfx/vgui/mouse.tga
+1068:0bd34950c59afbf70664cceaada1f895 valve/gfx/vgui/speaker4.tga
+1068:1926ecbcf1b403f0c4a30426ea74276c valve/gfx/vgui/timer.tga
+551:dbc1f67fcb4085e2af4d2f8ae9c2aecf valve/gfx/vgui/unchecked.tga
+1331:ea32108ee84736845fac671c8403bc15 valve/hw/3Dfx.cfg
+1312:b1df56c2fa4c6bf5f92393be578ad216 valve/hw/3DfxVoodoo1.cfg
+1312:b1df56c2fa4c6bf5f92393be578ad216 valve/hw/3DfxVoodoo2.cfg
+1330:7fd68c1cd6505d7c83a52a336286f210 valve/hw/3Dlabs.cfg
+157:1a47243d1e17e287a9fa2d884ba38a03 valve/hw/ATIRage128.cfg
+157:1a47243d1e17e287a9fa2d884ba38a03 valve/hw/ATIRage128d3d.cfg
+1219:7c2d910a94700c4bc996be0e7be3d9bb valve/hw/PowerVRSG.cfg
+426:7eb6f31ba7c122e6e2eecd51c146605a valve/hw/d3d.cfg
+63:a488b1fd9328a51d54f46a925c0224ab valve/hw/geforce.cfg
+32:7ae8579e67b60a274141611ddbf1710d valve/hw/matrox.cfg
+100:3eed1be0cb0667e3230fd568bc3f092f valve/hw/nvidiad3d.cfg
+1219:7c2d910a94700c4bc996be0e7be3d9bb valve/hw/pcx2.cfg
+1283:1a3736c9ab541f2b863679336477613d valve/hw/riva128.cfg
+32:815488687110fd2650fb723e12ac17b1 valve/hw/rivatnt.cfg
+14:65a2c0c1a436db19a93cc990b572cad6 valve/hw/rivatntd3d.cfg
+13:2ab2c9b04c0ba92ce87028a2247b5b30 valve/language.cfg
+311:7b1e697c6c3edba7ffa0a6f3f54a9550 valve/liblist.gam
+475820:f83fbaf9f28441df7e7020ef0f011b18 valve/liquids.wad
+821:a8af3f50139a96fcdde8f2e465187eb4 valve/listenserver.cfg
+68:687116f1b22f2ba9ebe12b91e0cdef71 valve/mapcycle.txt
+23978:b8d83a6a217e0433e4048ad7dc65f9e8 valve/resource/gameui_english.txt
+6136:7db0d352c71b47e15f0cbf24435a79b6 valve/resource/marlett.ttf
+14302:7bdd740b07cdbbbcd408586be29e3fdb valve/resource/valve_english.txt
+2:6c8349cc7260ae62e3b1396831a8398f valve/scripts/voicemodel.txt
+469:74db64f1e13d943d056a73fc99c0a8b6 valve/server.cfg
+2225:ee9677aabe2d276c3e5414f1edb6b38d valve/settings.scr
+7278:4a88a6e1b566d1746e458364d03af3d5 valve/skill.cfg
+1068:e18908f83cef9f43ab90e1aff1285a42 valve/spectatormenu.txt
+757:2f4decfea84cde13515792d80f2daea6 valve/spectcammenu.txt
+87988:e52005038d37b639bc91431f575e067c valve/spraypaint.wad
+90710:27dc6519e03db41adebe095175cbe6af valve/sprites/320_logo.spr
+7034:32f180af4041ad2b5714e51e050214fe valve/sprites/320_pain.spr
+12430:251c4ad11636ddfab80f11ecbf366569 valve/sprites/320_train.spr
+66366:91652d163dd68f3c8fe22e1eb6a51618 valve/sprites/320hud1.spr
+17214:e0ecee466964060f7e4a6afb21c7f619 valve/sprites/320hud2.spr
+17214:3a70ccee2065af3bca87346c5c4a36a2 valve/sprites/320hud3.spr
+9022:2871720edb6702e7c803b979a0c6cd6e valve/sprites/320hud4.spr
+370454:4a972be4bd6a377a7aa87189c3306b49 valve/sprites/640_logo.spr
+7034:85c160539cdf31d0bb1bfa62e3ce32a8 valve/sprites/640_pain.spr
+46990:4430da372c89647cba492153a9682e5a valve/sprites/640_train.spr
+66366:ad1f1061c17ac5500e75a0a8401ec77b valve/sprites/640hud1.spr
+66366:b4a477f89e5cd21b1203d930b590aebd valve/sprites/640hud2.spr
+66366:b8096191a43632412677601f6f400bcd valve/sprites/640hud3.spr
+66366:203b7f71a335352daba8590c859cbcdb valve/sprites/640hud4.spr
+66366:65bf4f788aa2932cab42e45ee33af9e8 valve/sprites/640hud5.spr
+66366:60c2d685ab383a20cee68e25cb5888e8 valve/sprites/640hud6.spr
+33598:55916fb5d8dcf43f55e03bda00b4e5ab valve/sprites/640hud7.spr
+17214:e9063b003ea10ba1185bf093d4f7d120 valve/sprites/640hud8.spr
+17214:e4601a73bb372e8785a59cad7be2c4e1 valve/sprites/640hud9.spr
+62550:d24f264315e04264ed05f1eb34f5e3bf valve/sprites/WXplo1.spr
+103710:a34be74ed962d3af3a6e7f8a8d230ec4 valve/sprites/aexplo.spr
+90690:27439ca9256e32672e4055a8c103512d valve/sprites/agrunt1.spr
+29622:a73139756dc39d5b5ba1938af29c325a valve/sprites/animglow01.spr
+1854:f7a289868402ccdac3c134b6b624a7b8 valve/sprites/arrow1.spr
+161310:0d62a42eca559fdb4e34dedb0f4fbd00 valve/sprites/b-tele1.spr
+54318:5c6994309317c971565934ee70af0151 valve/sprites/ballsmoke.spr
+99594:994a3251c8dc59c4d4e4c614733e3fe5 valve/sprites/bexplo.spr
+1914:c33fe23dcfa9853b6338b9949bafa52e valve/sprites/bhit.spr
+4986:906bf3912eae195dd57078b708e43553 valve/sprites/bigspit.spr
+54318:d2d3ff7db748a41684743bc901efd2b2 valve/sprites/blast.spr
+3294:3bc71326716722a6fe8023dc9614a61f valve/sprites/blood.spr
+1362:1997d9cad50118ef6799b3cff3798220 valve/sprites/blooddrop.spr
+41970:2520741d83cc03bab66a7a16a9cecadf valve/sprites/bloodspray.spr
+4926:87576dd60c8da2449893c41d6a9e4517 valve/sprites/blueflare1.spr
+4926:d349d3f55d451bd341f511988748cb98 valve/sprites/blueflare2.spr
+42170:32d52faea1e3217f152a934d58b62490 valve/sprites/bluejet1.spr
+62550:e96792aac9f8e328a49f7a36a19bd9a2 valve/sprites/bm1.spr
+7014:63c64c89f4b17795cdb0cab845fbf28f valve/sprites/bolt1.spr
+1086:1544f69b0699cceb95ff1b14a2c2c77e valve/sprites/bubble.spr
+161310:3d1bcb1e3a4945e0e32e7f13bcd10053 valve/sprites/c-tele1.spr
+1854:997ca30f4bbc5ba281b8e84822ef79f4 valve/sprites/camera.spr
+161310:7c66dfef210e833967998a37f189fcbd valve/sprites/cexplo.spr
+21390:801123876a11b953d41e2b2f2da5491d valve/sprites/cnt1.spr
+17214:a692ad324ddc7f32e32809d49474004c valve/sprites/crosshairs.spr
+161310:cb10fdc119d941e1cb7596bdd46f0761 valve/sprites/d-tele1.spr
+167730:52b5c36021089c4e6295fa508fbcdf9b valve/sprites/dexplo.spr
+1086:1b98c96c9595417287e469dc13fbc671 valve/sprites/dot.spr
+161310:7a145cc8a307ae7e7387364862e2b611 valve/sprites/e-tele1.spr
+161310:502eeb3568228584de6ce9f05f2cf3f9 valve/sprites/eexplo.spr
+161310:a473fc7c70aedd343e35014d88c11731 valve/sprites/enter1.spr
+161310:67a957f86e15bbb4055901c0285fe9ce valve/sprites/exit1.spr
+70302:2430f54bbe2b3f87ffd29ed6facb3cd0 valve/sprites/explode1.spr
+83050:9d28d26b1c973506c46b8c4a2c886adc valve/sprites/explode2.spr
+231810:1ffa9b18bc2328d8c27763a02a65aa3e valve/sprites/fexplo.spr
+98470:401780c3c74f35eedd959b944f588fc5 valve/sprites/fexplo1.spr
+47190:1da3b676a347f474f776f702ac652f40 valve/sprites/fire.spr
+4926:628984b7839c7d14c48c9a250a07e3f9 valve/sprites/flare1.spr
+2878:bb6338a67978b44a1039f086e4ab86ca valve/sprites/flare2.spr
+1854:7900ef0cf56c7c9e7ea184e607c61e6f valve/sprites/flare3.spr
+17274:c25b87ad11d02b48071e8d9f16b52adc valve/sprites/flare4.spr
+17274:b0cda4e4b921bbe2c745b0e5f9dd79bf valve/sprites/flare5.spr
+83130:df118dc686998024c38372d8df565c93 valve/sprites/flare6.spr
+1854:15124b093e23599965cfa43c99db9d11 valve/sprites/gargeye1.spr
+177910:9783187a6733b051f92f590c7da0ddd0 valve/sprites/gexplo.spr
+4926:f76b7bb2d977bfa47451aee3b329ff5f valve/sprites/glow01.spr
+4926:2932e68faad1a4af1ff73f240b4f0187 valve/sprites/glow02.spr
+4926:4b2c6c2ee86aefd794551628dbff8a82 valve/sprites/glow03.spr
+4926:d411f0c1bcb8ecabcec9f1b0f411174c valve/sprites/glow04.spr
+4926:30c0c19f5c5226225ac3959dfe1f1428 valve/sprites/glow05.spr
+129310:74c39d122ca6974703b840aba7365c12 valve/sprites/gwave1.spr
+185730:47da42c0ada2337fc1906e6d9105e757 valve/sprites/hexplo.spr
+4926:2a3fede47ce0a659fef0eafddc969deb valve/sprites/hotglow.spr
+4635:83ee8c6c0ca74b6479c2a985fc142854 valve/sprites/hud.txt
+1854:aae5e76083663255ebcea20bfef7dd71 valve/sprites/iflagblue.spr
+1854:fe70ac735f4ae0c519d03f4a23276f29 valve/sprites/iflagred.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayer.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayerblue.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayerc4.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayerdead.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayerred.spr
+1854:0b0ee3db7f60d560045f68896b80fb06 valve/sprites/iplayervip.spr
+1854:20addcd043cdf97d7908ef06066c2f41 valve/sprites/iunknown.spr
+2878:0d8a181882ad0b534773c178f3a4a25b valve/sprites/laserbeam.spr
+1086:27db344d2e9173d03a689213c61c98fe valve/sprites/laserdot.spr
+7014:3ee32c47c589c2e53fa63ec021322d5e valve/sprites/lgtning.spr
+370454:4a972be4bd6a377a7aa87189c3306b49 valve/sprites/logo.spr
+4986:cdfcbb4008ec3468e38c550bb88fd9fa valve/sprites/mommablob.spr
+4986:a11e1dd87297e011532eedfda2552dcd valve/sprites/mommaspit.spr
+2898:95b740cfaf57accc754808297f36aa9d valve/sprites/mommaspout.spr
+11982:b6fbd4b296a757389f16f1c0f00e5595 valve/sprites/moths.spr
+83130:9f1201e2962d6f67ee3e8f20829f493d valve/sprites/mushroom.spr
+33738:9774a9a1a3ff79fcc5a86c793093108d valve/sprites/muz1.spr
+4926:aeeefbc9a93f875139c647fa0cc5963f valve/sprites/muz2.spr
+4926:6595db8a3aa65243b3711f9b3ca99da2 valve/sprites/muz3.spr
+4926:8db71e90aca38167372e5b7b4c6dfca8 valve/sprites/muz4.spr
+4926:0256a71e301a9366bedf61004d8f98f0 valve/sprites/muz5.spr
+4926:27b9da25f53b0ed5f9321ed7c0bea0f2 valve/sprites/muz6.spr
+4926:7eef5455a6d6165b0c83a0cfcfa8a9c5 valve/sprites/muz7.spr
+4926:30396b8be891392a8a650f69f0e8f434 valve/sprites/muz8.spr
+9042:4ce34d74473165bcbeb66955ade049d4 valve/sprites/muzzleflash.spr
+9042:3315a3543c5e62e61633fed552fb82a4 valve/sprites/muzzleflash1.spr
+9042:66b185dcea56323f494fff46acc6e10d valve/sprites/muzzleflash2.spr
+4926:aeeefbc9a93f875139c647fa0cc5963f valve/sprites/muzzleflash3.spr
+46086:6b5ec9f4e152fbd7b7bc4812ea555879 valve/sprites/nhth1.spr
+4926:36abeda612eef366b95dbf49ad8a6a14 valve/sprites/oriented.spr
+7014:3209216d5a2ade83dc3b9031a7d287a7 valve/sprites/plasma.spr
+70302:ab4a2cd908042195dca292f34439068d valve/sprites/poison.spr
+193410:69928c82790933be91717c03853bf59d valve/sprites/portal1.spr
+4926:913fb812bf02405e557a6698262d62fa valve/sprites/redflare1.spr
+4926:764fd8116c5177b84e6191adfc00db56 valve/sprites/redflare2.spr
+1854:2f23e45a52e8fa19a6227a54ecf98d56 valve/sprites/richo1.spr
+62550:dd8f9b8f85f6a420c9d3f406183e7593 valve/sprites/richo2.spr
+21390:918677b2740424ee2a699a597bf0f222 valve/sprites/rjet1.spr
+1342:0fb9e328922f4e6656878d7f7495ff82 valve/sprites/rope.spr
+7726:b15448d2887838577c56327e350c9706 valve/sprites/sdrip1.spr
+4926:61cc912faf5e4aa8f95de9cddf03071a valve/sprites/shellchrome.spr
+4926:aecc5ae7744a57ebf4be72800f4afc99 valve/sprites/shockwave.spr
+90710:27dc6519e03db41adebe095175cbe6af valve/sprites/small_logo.spr
+11150:512f9356ea5112349bf42c24988e4f0d valve/sprites/smoke.spr
+5754:7e33a6ff0e46eaca7a8ce7a443da1a21 valve/sprites/spark1.spr
+4926:1ce5383826861d984019b49552c99a92 valve/sprites/spotlight01.spr
+4926:061f5f6098d76d6a0b84125f6a2a1843 valve/sprites/spotlight02.spr
+4926:30c0c19f5c5226225ac3959dfe1f1428 valve/sprites/spotlight03.spr
+4926:30c0c19f5c5226225ac3959dfe1f1428 valve/sprites/spotlight04.spr
+25706:3e3473a50354e4f519ce1a2cb5eb33aa valve/sprites/steam1.spr
+21690:1bde20d8d6ac884b29d015942e38fa06 valve/sprites/stmbal1.spr
+4926:aecc5ae7744a57ebf4be72800f4afc99 valve/sprites/streak.spr
+161310:6a641690bcf9dc7f0f54c2f073b59154 valve/sprites/tele1.spr
+4926:0035d499b32bd7a5e0ec02629b78d2d2 valve/sprites/tile.spr
+1914:1d39a86706a2c54bd9d8350179fa0aba valve/sprites/tinyspit.spr
+1854:b7d2a5dc371a9fd99ccf31eaf0c67606 valve/sprites/voiceicon.spr
+4926:aea5462bc2ac3e70cb004a5dab9b2ae3 valve/sprites/vp_parallel.spr
+4926:50d28396c4be098758bd2fdd66b1a5c8 valve/sprites/vp_parallel_oriented.spr
+4926:59f29538acf57401b63b3d394bbea6f0 valve/sprites/wallpuff.spr
+42170:9cc1ef6a934e1f873a59216e19c3b082 valve/sprites/wdrip2.spr
+425:85fbb21f5f416e2178eafb3c0507a502 valve/sprites/weapon_357.txt
+455:bb5038cd8ed06df8e34e5dc045ae16e7 valve/sprites/weapon_9mmar.txt
+352:cb69e6ff45cc0182b9620e15430c353d valve/sprites/weapon_9mmhandgun.txt
+511:1ad104b22c4113981f3ed8146bc5c985 valve/sprites/weapon_crossbow.txt
+136:cb6c134cc2c15274b0122c60fa9c9201 valve/sprites/weapon_crowbar.txt
+283:5628b9007a3abf736c2288e1c7f968ef valve/sprites/weapon_egon.txt
+280:6d292984b2a977a45fe409723a5cad62 valve/sprites/weapon_gauss.txt
+204:703e27711100c5fd9c9a4264bf1336bc valve/sprites/weapon_handgrenade.txt
+287:3f2004bb3293628e0e59fa26b2e6106b valve/sprites/weapon_hornetgun.txt
+207:8663b3f1e1d990618b30524d3f124700 valve/sprites/weapon_question.txt
+284:56b4c24f44406623494812b1ce3ace42 valve/sprites/weapon_rpg.txt
+207:48d82d04cb84f750745829328e9e7e8f valve/sprites/weapon_satchel.txt
+360:5dfb5bf414ecfa09ca522e06fccf3a8f valve/sprites/weapon_shotgun.txt
+211:d625cf317d213fbf1f870f603a9c6d1a valve/sprites/weapon_snark.txt
+209:2b9f1a97cc83262fc952d1dfa01d2e4e valve/sprites/weapon_tripmine.txt
+1086:17ac61d8219a602b11be53cc832bce1f valve/sprites/white.spr
+58434:e721310320634dd7b64c352899ffd40d valve/sprites/wsplash3.spr
+1854:edc773cf56910dfc825807bfbf1043fc valve/sprites/xbeam1.spr
+1854:16a8b70e8dce48342b17e33716cebac7 valve/sprites/xbeam2.spr
+1854:eaf14211dae14ef38bb4f20670613ae2 valve/sprites/xbeam3.spr
+1854:107e211c1d09b4a9bf7de8a325b632bf valve/sprites/xbeam4.spr
+1854:abe54e8962567eca17ddf2a8574b8477 valve/sprites/xbeam5.spr
+2878:b7e04b7c3ad47ba77fcc3f0fb02875e3 valve/sprites/xenobeam.spr
+29762:421e9815facfe8639e4a541971f2e78f valve/sprites/xffloor.spr
+83130:7969220ab340ca2352a81294173d49b3 valve/sprites/xfire.spr
+83130:f37426aa697467e266760242df5f5306 valve/sprites/xfire2.spr
+83130:393de2bffdbc1d41096c24164b705d71 valve/sprites/xfireball3.spr
+83130:a754f734e343d31cda30a1145ceb0653 valve/sprites/xflare1.spr
+83130:f3f24602e557f1d5503d99e9f7c6fb88 valve/sprites/xflare2.spr
+83130:889678da9bc34a5300facea3c7a9eaf7 valve/sprites/xflare3.spr
+16470:22f3eeb5d7427862b176aa1e261602fa valve/sprites/xsmoke1.spr
+42170:03d96e1f175d39f0dabbbe0dd5c52988 valve/sprites/xsmoke3.spr
+29762:a970d3c50c4ed1cbecd766dac9f01380 valve/sprites/xsmoke4.spr
+12294:dd6fafc538dd99bc4bac90c4bbe58b05 valve/sprites/xspark1.spr
+12294:5d219554d3ede90a6cfb42990f1d99bf valve/sprites/xspark2.spr
+12294:b7a8928b25ed6a11763c6ff5d9d30eb9 valve/sprites/xspark3.spr
+12294:c53d3aa9e7ae51cb64e3993d7a7abb9d valve/sprites/xspark4.spr
+31830:aacc3fd6d3e37f43d179ceaffb245f81 valve/sprites/xssmke1.spr
+4926:bdbfaf783a7d4ecba9ed664c2f27fa7f valve/sprites/yelflare1.spr
+4926:44b23cde4228fdc33a71c40d0df92220 valve/sprites/yelflare2.spr
+1854:0cbe5b1398041f64b64227f84a3609ca valve/sprites/zbeam1.spr
+1854:32703fd356300a3550743051ff746319 valve/sprites/zbeam2.spr
+1854:542dff4cf746974d15375943a4937e46 valve/sprites/zbeam3.spr
+1854:cf775534bb65ea2291fe2649399bdd2e valve/sprites/zbeam4.spr
+1854:beed4449c045111c9272f18f959f7f74 valve/sprites/zbeam5.spr
+1854:bc457f62ee5dba3e3f629cad9074bd90 valve/sprites/zbeam6.spr
+62550:d52e4ae53f207e89f9984290f6d43deb valve/sprites/zerogxplode.spr
+41:9be8c59c51d6a2927f2f6e1720a15d41 valve/steam.inf
+2:7cbbc409ec990f19c78c75bd1e06f215 valve/steam_appid.txt
+443:d3eca64d6e47275cedc135b6e7c3dc5d valve/steamcomm.lst
+11744:a43d2ff051c84e22c4f8113e9b665ef1 valve/titles.txt
+1105:c9cf6ecf2bc36f9a48416063409a84c6 valve/user.scr
+356:49b89267ce7c9daee488b41c7ecbae66 valve/valve.rc
+166:387342d19832af32c980043baeda1860 valve/valvecomm.lst
+0:d41d8cd98f00b204e9800998ecf8427e valve/violence.cfg
+6514528:151fb9a90961937f923083c3f0d782e1 valve/xeno.wad

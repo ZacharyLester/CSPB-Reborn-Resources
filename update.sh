@@ -31,7 +31,7 @@ fi
 # everything the game needs comes from the repo (nothing is bundled in the APK):
 # every folder in ROOTS is scanned completely, minus the EXCLUDE patterns.
 # Add a root folder here if the game needs more (e.g. valve), add a ! line for files that must NOT be shipped.
-ROOTS="engine cstrike"
+ROOTS="engine valve cstrike"
 
 {
 	find $ROOTS -type f \
