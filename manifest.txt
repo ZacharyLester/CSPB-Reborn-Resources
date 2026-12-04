@@ -650,7 +650,6 @@
 83944:81c811787a5050d8a541e14acebfa182 cstrike/models/equip/helmet_acid.mdl
 11256:3162a1d490d64e713e451ed8cad812bd cstrike/models/equip/helmet_bella.mdl
 74740:f9da2b113925b61c6ecd6890d6a0175f cstrike/models/equip/helmet_chou.mdl
-524:a357c05101d59fe50449c8a8f8058c5d cstrike/models/equip/helmet_default.mdl
 73792:9759568bff7444ecf77e6bd8a467bf45 cstrike/models/equip/helmet_dfox.mdl
 73288:0592781d7e5eb409dde989f0857794ab cstrike/models/equip/helmet_hide.mdl
 84048:503f5a0c5517588d46a1390dced401c1 cstrike/models/equip/helmet_keen.mdl
