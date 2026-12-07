@@ -595,8 +595,8 @@
 26386:20c7f1b1468bcefd43f72de9775debce cstrike/media/rounddraw.wav
 3672784:9efe0fa3d35018dc5385ee9a0dcfd691 cstrike/models/animpack/female.mdl
 2998228:4e26f0812656ab8f736880fa5e9bae0b cstrike/models/animpack/male.mdl
-354772:72bafe2203d7cd1a0b2a7dcf13744788 cstrike/models/arms/v_acid.mdl
-86928:31c6f02ebc2bf37a3db08ba2177d37a5 cstrike/models/arms/v_acid.wgt
+495908:8bda305710f19f4c031f7b2faf1427e5 cstrike/models/arms/v_acid.mdl
+100144:5ac1b19d21f91bd441a2d6bd33f5b791 cstrike/models/arms/v_acid.wgt
 386248:6ceb0a8a620dc135219ca849b5c13d5c cstrike/models/arms/v_bella.mdl
 147184:a1345d2e795d24201cb15ac35e3a407f cstrike/models/arms/v_bella.wgt
 492380:9ab0966c24230f45db638c9614f4b52e cstrike/models/arms/v_bella_belly.mdl
@@ -641,8 +641,8 @@
 107424:d18974b2c1d3e267598ea02fde486b01 cstrike/models/arms/v_leopard_hitman.wgt
 342072:4baa8b79911a49f89fe0f1527ab446b1 cstrike/models/arms/v_leopard_madness.mdl
 80208:48c3f163b6da5515512fa8cc2f5b52e1 cstrike/models/arms/v_leopard_madness.wgt
-358264:d4d42999adaca2f4f39b6ac123885a4c cstrike/models/arms/v_redbull.mdl
-93984:9c625cbda5d07b15525520d62f23077c cstrike/models/arms/v_redbull.wgt
+479076:764cb783493525094914e233d3a014c2 cstrike/models/arms/v_redbull.mdl
+87488:ad5b4b147a9a8f27a44447304ac9baac cstrike/models/arms/v_redbull.wgt
 345256:8ad84204657bdea57dee2aa9f8f0223b cstrike/models/arms/v_tarantula.mdl
 83904:abe531141d2e5e644a1f4b0ec385a279 cstrike/models/arms/v_tarantula.wgt
 614516:3cecc5daf505e5dc21acfe257d0bc86d cstrike/models/arms/v_viper.mdl
