@@ -293,6 +293,7 @@
 47672:20e34831fefb240af32d632ab5095876 cstrike/gfx/vgui/death/d_apc9.png
 47672:20e34831fefb240af32d632ab5095876 cstrike/gfx/vgui/death/d_apc9_gold.png
 46566:0a016fba224c1e845d66bb9581ae4012 cstrike/gfx/vgui/death/d_arabian_sword.png
+46566:0a016fba224c1e845d66bb9581ae4012 cstrike/gfx/vgui/death/d_arabian_sword_beach.png
 50216:8e23929eb3e3e54d22d0c6208510d0a8 cstrike/gfx/vgui/death/d_as50.png
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_knife.png
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_thrown.png
@@ -781,6 +782,9 @@
 1176:12b2e18c30d3b182e02fb2e9707704de cstrike/spectatormenu.txt
 755:c437a07049dcd6ddfbbef633c781f6d0 cstrike/spectcammenu.txt
 58528446:b57d5bb011b5efadae96f39119daabc8 cstrike/sprites.pak
+3294:992def16b1dab98d35b76a2a1c1a7c5c cstrike/sprites/blood.spr
+1362:1997d9cad50118ef6799b3cff3798220 cstrike/sprites/blooddrop.spr
+656370:d041df73782fd0531dc7811ca0defd75 cstrike/sprites/bloodspray.spr
 21626:8f26f8dcc92389118ea3272c0ed81e60 cstrike/sprites/muzzleflash1.spr
 37754:9ebf18096d0c7044d69245d6ca2315d8 cstrike/sprites/muzzleflash_silencer.spr
 43:c436559cf4f96a9e61eb79c6d8742e12 cstrike/steam.inf
