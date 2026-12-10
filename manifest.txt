@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-2996936:bd4a6622d69f6bb3837c34980f7bd7b7 cstrike/arm64-v8a/libclient.so
+2992840:a774cca0c1e3b48bc36d32066f3810e4 cstrike/arm64-v8a/libclient.so
 980656:199f4ada1e2f6d7bf8963ac81ae7dc95 cstrike/arm64-v8a/libmenu.so
-4531752:e2bd6f2b503eab4fa590c06f386bc3c7 cstrike/arm64-v8a/libserver.so
-2085784:ac875bf9dc1a895b4c870eb08095000d cstrike/armeabi-v7a/libclient.so
+4519464:e0bf0d8bd5641e25f7bf7772d85f9263 cstrike/arm64-v8a/libserver.so
+2085784:3b0059b7543cae23f0b4174c13e757f5 cstrike/armeabi-v7a/libclient.so
 628616:484bf22969b84073c8ab6152813ec7de cstrike/armeabi-v7a/libmenu.so
-2830848:5b7cb8b85e428da41ac695a9f4f87bca cstrike/armeabi-v7a/libserver.so
+2830848:3cd2f5518e15e8f8939cc4a3580af3b1 cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -797,8 +797,8 @@
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 406:689012cb75465f877a1e1270d09a060f cstrike/video.cfg
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-2848216:56c5a85747913c2641812e4ae34eb4a2 engine/arm64-v8a/libxash.so
-1928448:a23af693f7c14e945aec8630cc0f8a0c engine/armeabi-v7a/libxash.so
+2856416:11929b368d18fe4043d96335181f7de4 engine/arm64-v8a/libxash.so
+1928448:85bbc12f3e8a7bfeeaffabb3a40eae44 engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
