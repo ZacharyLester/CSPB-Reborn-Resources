@@ -793,8 +793,8 @@
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 406:689012cb75465f877a1e1270d09a060f cstrike/video.cfg
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-2864600:34cf303e6ab3f2b655536b96cfb374b6 engine/arm64-v8a/libxash.so
-1928448:6a51c011b4c61da3492e54264e8c966c engine/armeabi-v7a/libxash.so
+2860504:f19b73bd03a9690b74fc363c41d8766c engine/arm64-v8a/libxash.so
+1928448:59931a5fa9a1a158560e3c192754fbb2 engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
