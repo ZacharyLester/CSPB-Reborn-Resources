@@ -5,10 +5,10 @@
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
 2996936:bd4a6622d69f6bb3837c34980f7bd7b7 cstrike/arm64-v8a/libclient.so
 980656:199f4ada1e2f6d7bf8963ac81ae7dc95 cstrike/arm64-v8a/libmenu.so
-4523560:cae5a3e70675ab6fae0adbe440489ccc cstrike/arm64-v8a/libserver.so
+4531752:e2bd6f2b503eab4fa590c06f386bc3c7 cstrike/arm64-v8a/libserver.so
 2085784:ac875bf9dc1a895b4c870eb08095000d cstrike/armeabi-v7a/libclient.so
 628616:484bf22969b84073c8ab6152813ec7de cstrike/armeabi-v7a/libmenu.so
-2830848:07ecb4c7e4b774968a53bfac6e0aa98b cstrike/armeabi-v7a/libserver.so
+2830848:5b7cb8b85e428da41ac695a9f4f87bca cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
