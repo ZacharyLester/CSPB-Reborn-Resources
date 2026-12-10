@@ -754,7 +754,7 @@
 1039:ca303699059dbdad5d5316331d0c59d2 cstrike/resource/ui/inputdevices.xml
 751:75c90757496a38fd6f93389b835990cc cstrike/resource/ui/inventory.xml
 4798:6ab788ee65a7d1422d7da11f470c8c44 cstrike/resource/ui/lobby.xml
-5545:1b68cbdc7521a8d2658603fe18b23553 cstrike/resource/ui/main.xml
+5545:3c658ef930cac895d3815378350c6c35 cstrike/resource/ui/main.xml
 12103:17e2a2cfcd205e2549f47ea731506044 cstrike/resource/ui/options.xml
 1355:fd37b9192699b6112e92cee5223401e7 cstrike/resource/ui/pause.xml
 3496:f64c82175e4b6ecc1f7b45a0a61eec15 cstrike/resource/ui/shop.xml
