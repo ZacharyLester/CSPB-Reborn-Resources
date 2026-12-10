@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-2992840:fa01e87e4595efa4a4f9ed70bd9037f0 cstrike/arm64-v8a/libclient.so
+2992840:39feeb45b5e23b8fbe1240f2d52c29a4 cstrike/arm64-v8a/libclient.so
 980656:6932a73d415ad643f3e3f43389b7cb47 cstrike/arm64-v8a/libmenu.so
-4531752:0cf88bbd6f7b331334ef05f543b8843c cstrike/arm64-v8a/libserver.so
-2085784:6a7d5bf0bbfd6ade74294b1f4036d3d8 cstrike/armeabi-v7a/libclient.so
+4523560:9493bf5cbdfe9b026380f1f75e42b7d9 cstrike/arm64-v8a/libserver.so
+2085784:09ff46a0ea12faabc9059e99fb693f52 cstrike/armeabi-v7a/libclient.so
 628616:e0906bc50e2a7f6ca58369769660ab03 cstrike/armeabi-v7a/libmenu.so
-2830848:c77cd3b1b978876fd89915561edbc809 cstrike/armeabi-v7a/libserver.so
+2830848:930e6b3fa5c448ff30451b339eea284b cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -594,8 +594,8 @@
 463600:938847efa95fd6934c4ed99f0e2a91cd cstrike/media/launch_upmenu1.wav
 278300:063423d3574825aa3b8d9c3c44d726f4 cstrike/media/pb_ui_select.wav
 26386:20c7f1b1468bcefd43f72de9775debce cstrike/media/rounddraw.wav
-3672784:9efe0fa3d35018dc5385ee9a0dcfd691 cstrike/models/animpack/female.mdl
-2998228:4e26f0812656ab8f736880fa5e9bae0b cstrike/models/animpack/male.mdl
+3744992:918309398543bec1936b28759f906f9f cstrike/models/animpack/female.mdl
+3053068:f00f742991783223088b02ada06f4049 cstrike/models/animpack/male.mdl
 495908:8bda305710f19f4c031f7b2faf1427e5 cstrike/models/arms/v_acid.mdl
 100144:5ac1b19d21f91bd441a2d6bd33f5b791 cstrike/models/arms/v_acid.wgt
 386248:6ceb0a8a620dc135219ca849b5c13d5c cstrike/models/arms/v_bella.mdl
@@ -724,6 +724,7 @@
 554064:b992d1ae8575243f54f1dd43c694ed29 cstrike/models/v_luger_p08.mdl
 496316:bcde086e38886f6e57004be152eb727f cstrike/models/v_m1887.mdl
 398228:ade6696a5a8b85a0ce0756a257733d17 cstrike/models/v_m7.mdl
+1107304:68d806849e4b3343595b363a44ff65c9 cstrike/models/v_mercury_saber.mdl
 422772:6cfdc007a3f991717919b93f534e0f15 cstrike/models/v_miniaxe.mdl
 598956:462dffb9ed9e94a6434313d16195ecce cstrike/models/v_mp7.mdl
 664748:70df28813d696d2d1ce5207fdc0fdb3f cstrike/models/v_p90.mdl
