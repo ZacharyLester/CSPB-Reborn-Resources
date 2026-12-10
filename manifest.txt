@@ -725,7 +725,7 @@
 554064:b992d1ae8575243f54f1dd43c694ed29 cstrike/models/v_luger_p08.mdl
 496316:bcde086e38886f6e57004be152eb727f cstrike/models/v_m1887.mdl
 398228:ade6696a5a8b85a0ce0756a257733d17 cstrike/models/v_m7.mdl
-1107380:846d5dde2397bafbb6c9ea92f44aa203 cstrike/models/v_mercury_saber.mdl
+1107380:a73250bcb87ebc31ca8a08eb673ad491 cstrike/models/v_mercury_saber.mdl
 422772:6cfdc007a3f991717919b93f534e0f15 cstrike/models/v_miniaxe.mdl
 598956:462dffb9ed9e94a6434313d16195ecce cstrike/models/v_mp7.mdl
 664748:70df28813d696d2d1ce5207fdc0fdb3f cstrike/models/v_p90.mdl
