@@ -322,6 +322,7 @@
 52964:22abaefc31e0f275e0f561ff16da45ea cstrike/gfx/vgui/death/d_luger_p08.png
 33354:6d31583d4eef996fc514e36698f96913 cstrike/gfx/vgui/death/d_m1887.png
 30741:d7b06a21949b86c308682d5335d59e52 cstrike/gfx/vgui/death/d_m7.png
+19517:930f4a2f5ca478c825c22d2fc757fcb1 cstrike/gfx/vgui/death/d_mercury_saber.png
 62253:3624751a7dad25f1f3ad92cb1fda7a0e cstrike/gfx/vgui/death/d_miniaxe.png
 62253:3624751a7dad25f1f3ad92cb1fda7a0e cstrike/gfx/vgui/death/d_miniaxe_thrown.png
 39463:8590fd09b61e862c43ea311f44ec6a23 cstrike/gfx/vgui/death/d_mp7.png
@@ -569,6 +570,7 @@
 8798:aafba086f8070c97ff3e900a40560b80 cstrike/gfx/vgui/wpn_icon/weapon_kukri.png
 7106:a28a4f246e62ebd8ee25a930667ad49c cstrike/gfx/vgui/wpn_icon/weapon_m1887.png
 4778:571d57f64915e936ea7a678aa735d413 cstrike/gfx/vgui/wpn_icon/weapon_m7.png
+154468:5ca3c94a3e2dd3e18311e6d8d68aab74 cstrike/gfx/vgui/wpn_icon/weapon_mercury_saber.png
 5337:83b13ee7787115eb60aa4973dfc9be11 cstrike/gfx/vgui/wpn_icon/weapon_miniaxe.png
 7197:7ff381211edcda5718bbe576837002f1 cstrike/gfx/vgui/wpn_icon/weapon_mp7.png
 9193:88008a3da099f6890bf5856898470736 cstrike/gfx/vgui/wpn_icon/weapon_p90.png
