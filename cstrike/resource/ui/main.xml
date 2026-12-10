@@ -30,11 +30,11 @@
 		<tile align="center" text="Quest" group="left" x="120" y="48" w="80" h="20" charsize="small"/>
 
 		<!-- room list panel -->
-		<panel tag="rooms" x="-796" y="50" w="780" h="656">
-			<rect x="0" y="0" w="780" h="656" fill="${c-panel}" border="${c-line}"/>
+		<panel tag="rooms" x="-796" y="46" w="780" h="600">
+			<rect x="0" y="0" w="780" h="600" fill="${c-panel}" border="${c-line}"/>
 			<label text="001   Public Server 01" x="14" y="10" w="300" h="20" align="left" charsize="small" color="${c-text}"/>
 
-			<table source="rooms" x="8" y="40" w="764" h="350" charsize="small" sorting="true" framed="true">
+			<table source="rooms" x="8" y="34" w="764" h="300" charsize="small" sorting="true" framed="true">
 				<column title=""          width="32"   fixed="true"/>
 				<column title="Room Name" width="0.45"/>
 				<column title="Stage"     width="0.25"/>
@@ -43,22 +43,22 @@
 			</table>
 
 			<!-- chat / notice -->
-			<tile align="center" text="All"     group="chat" selected="true" x="8"   y="400" w="106" h="22" charsize="small"/>
-			<tile align="center" text="Team"    group="chat" x="116" y="400" w="106" h="22" charsize="small"/>
-			<tile align="center" text="Clan"    group="chat" x="224" y="400" w="106" h="22" charsize="small"/>
-			<tile align="center" text="Whisper" group="chat" x="332" y="400" w="106" h="22" charsize="small"/>
-			<tile align="center" text="Notice"  group="chat" x="440" y="400" w="106" h="22" charsize="small"/>
-			<rect x="8" y="424" w="764" h="150" fill="${c-well}" border="${c-line}"/>
-			<label x="16" y="430" w="748" h="136" align="top-left" charsize="small" color="${c-accent}"
+			<tile align="center" text="All"     group="chat" selected="true" x="8"   y="342" w="106" h="22" charsize="small"/>
+			<tile align="center" text="Team"    group="chat" x="116" y="342" w="106" h="22" charsize="small"/>
+			<tile align="center" text="Clan"    group="chat" x="224" y="342" w="106" h="22" charsize="small"/>
+			<tile align="center" text="Whisper" group="chat" x="332" y="342" w="106" h="22" charsize="small"/>
+			<tile align="center" text="Notice"  group="chat" x="440" y="342" w="106" h="22" charsize="small"/>
+			<rect x="8" y="368" w="764" h="140" fill="${c-well}" border="${c-line}"/>
+			<label x="16" y="374" w="748" h="128" align="top-left" charsize="small" color="${c-accent}"
 			       text="[Notice] Welcome to ${game-title}. Pick a room from the list, or press QUICK START."/>
 
 			<!-- actions -->
-			<tile align="center" text="QUICK START" x="8" y="590" w="250" h="52" fill="${c-accent}" hover-fill="${c-hover}"
+			<tile align="center" text="QUICK START" x="8" y="522" w="250" h="52" fill="${c-accent}" hover-fill="${c-hover}"
 			      border="${c-hover}" onclick="call:rooms.quick"/>
-			<tile align="center" text="Create"   x="-308" y="594" w="72" h="44" charsize="small" onclick="call:ui.lobby_create"/>
-			<tile align="center" text="Internet" group="src" selected="true" x="-232" y="594" w="72" h="44" charsize="small" onclick="call:rooms.source internet"/>
-			<tile align="center" text="LAN"      group="src" x="-156" y="594" w="72" h="44" charsize="small" onclick="call:rooms.source lan"/>
-			<tile align="center" text="Refresh"  x="-80"  y="594" w="72" h="44" charsize="small" onclick="call:rooms.refresh"/>
+			<tile align="center" text="Create"   x="-308" y="526" w="72" h="44" charsize="small" onclick="call:ui.lobby_create"/>
+			<tile align="center" text="Internet" group="src" selected="true" x="-232" y="526" w="72" h="44" charsize="small" onclick="call:rooms.source internet"/>
+			<tile align="center" text="LAN"      group="src" x="-156" y="526" w="72" h="44" charsize="small" onclick="call:rooms.source lan"/>
+			<tile align="center" text="Refresh"  x="-80"  y="526" w="72" h="44" charsize="small" onclick="call:rooms.refresh"/>
 		</panel>
 
 		<!-- bottom bar -->
