@@ -298,6 +298,7 @@
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_knife.png
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_thrown.png
 41850:7b35dd3d0f1da956c123298aa3470cbc cstrike/gfx/vgui/death/d_butterfly.png
+41850:7b35dd3d0f1da956c123298aa3470cbc cstrike/gfx/vgui/death/d_butterfly_vittoria.png
 60442:d032255799d802cd6152aa8ebdac1445 cstrike/gfx/vgui/death/d_cheytac_m200.png
 39070:056462ae038f47c2b2deb8e84899d3f9 cstrike/gfx/vgui/death/d_colt_python.png
 88718:6b32236bd8734b5d620d9929385afe89 cstrike/gfx/vgui/death/d_deathscythe.png
