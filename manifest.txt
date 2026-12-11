@@ -705,7 +705,7 @@
 852300:092d06849a20b97d569fd67ceb73ea85 cstrike/models/v_apc9.mdl
 658240:e60d30343e93992c210ffc38571f51d2 cstrike/models/v_arabian_sword.mdl
 554696:93b09afccdf41fb1c815b0755ecb85c5 cstrike/models/v_as50.mdl
-378828:a8183d17c999a2abd208751719c582fe cstrike/models/v_ballistic_knife.mdl
+379272:bd3afb54dcfbee15a7161126bd7ed2eb cstrike/models/v_ballistic_knife.mdl
 720316:fee3b29cf1ff3ca5842693db6f0482bc cstrike/models/v_butterfly.mdl
 456860:d4c664facad0c1a8e4617088344ae9fd cstrike/models/v_c4.mdl
 54360:af406d621bd90f20f2bbdb0d983acd7b cstrike/models/v_centered.mdl
