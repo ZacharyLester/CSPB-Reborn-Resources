@@ -716,7 +716,7 @@
 983108:a8b0972bc0b4fef70dd21a4b89601f45 cstrike/models/player/spetsnaz/spetsnaz.mdl
 840428:acea71f717bff616d28c17ffa1f876b9 cstrike/models/player/terror/terror.mdl
 524196:4c9ac97d69aa050db8178cdb74cd85aa cstrike/models/player/urban/urban.mdl
-1448348:14a1fedae135f3a8cee0e7fdf6dc9bd9 cstrike/models/v_870mcs.mdl
+1479116:16d6b0d2cf6389e277a4b8ef82eb5157 cstrike/models/v_870mcs.mdl
 1524732:4f8212e01aa586bac49cf3736ebe22b4 cstrike/models/v_ak47_fc.mdl
 1430948:89b916547e77116d2120b39d076c913e cstrike/models/v_ak_sopmod.mdl
 529016:9b6ee2c9962a3f5cac74c4bcababe335 cstrike/models/v_aks74u.mdl
