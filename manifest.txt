@@ -328,7 +328,7 @@
 39463:8590fd09b61e862c43ea311f44ec6a23 cstrike/gfx/vgui/death/d_mp7.png
 7440:a22871db6ff00dc8e5d6ba761e724b73 cstrike/gfx/vgui/death/d_null.png
 42637:cfa5fe94a48608e5a4c9ffd7aa33081b cstrike/gfx/vgui/death/d_p90.png
-52895:a112f64b3c49d4fb61e49decee321707 cstrike/gfx/vgui/death/d_saiga.png
+52895:a112f64b3c49d4fb61e49decee321707 cstrike/gfx/vgui/death/d_saiga12.png
 41772:fc6543ba32c1ac62b19d13c61b0d0adf cstrike/gfx/vgui/death/d_sf_shotgun.png
 51638:183f3767076e396bea3db1eacdafdc01 cstrike/gfx/vgui/death/d_ssg69.png
 7440:b2abecba6746cc7508d7a6db8fad72ef cstrike/gfx/vgui/death/d_worldspawn.png
@@ -576,7 +576,7 @@
 4779:4bd9fccd5f01284c27c7acaaa0f65ac3 cstrike/gfx/vgui/wpn_icon/weapon_miniaxe.png
 6717:df6d45bc691bacf63451200603c8e25f cstrike/gfx/vgui/wpn_icon/weapon_mp7.png
 8761:3edb5aa8ab09692f632606aa1ae5e79b cstrike/gfx/vgui/wpn_icon/weapon_p90.png
-427628:c2f4af757ff285845a70883eca3d069e cstrike/gfx/vgui/wpn_icon/weapon_saiga.png
+427628:c2f4af757ff285845a70883eca3d069e cstrike/gfx/vgui/wpn_icon/weapon_saiga12.png
 10153:017d394485f95fb8d1453b73863aedf3 cstrike/gfx/vgui/wpn_icon/weapon_sf_shotgun.png
 3992:a54113771300e0c6ce0caedd088333c4 cstrike/gfx/vgui/wpn_icon/weapon_special.png
 7263:b31d3fd0cd61f55225dca4fd0807c158 cstrike/gfx/vgui/wpn_icon/weapon_ssg69.png
@@ -748,7 +748,7 @@
 422772:6cfdc007a3f991717919b93f534e0f15 cstrike/models/v_miniaxe.mdl
 598956:462dffb9ed9e94a6434313d16195ecce cstrike/models/v_mp7.mdl
 664748:70df28813d696d2d1ce5207fdc0fdb3f cstrike/models/v_p90.mdl
-681540:6386705c4dcf37963b91edde0eae87ec cstrike/models/v_saiga.mdl
+681540:6386705c4dcf37963b91edde0eae87ec cstrike/models/v_saiga12.mdl
 959820:b7651b58e371e1bf41bae15478d711d3 cstrike/models/v_sf_shotgun.mdl
 448364:92d536fc71471efea24236761313a542 cstrike/models/v_shark_knife.mdl
 86200:fa096edbc967e1fce383bad0722aff54 cstrike/models/v_shark_knife.wgt
@@ -815,7 +815,6 @@
 2:d3d9446802a44259755d38e6d163e820 cstrike/steam_appid.txt
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
-406:689012cb75465f877a1e1270d09a060f cstrike/video.cfg
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
 2848216:73cfdb9379c6b91c86e9ac626cac33e1 engine/arm64-v8a/libxash.so
 1928448:3e3dc67d273404c64baee849685bdfe0 engine/armeabi-v7a/libxash.so
