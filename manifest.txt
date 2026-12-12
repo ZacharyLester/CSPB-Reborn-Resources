@@ -600,8 +600,8 @@
 463600:938847efa95fd6934c4ed99f0e2a91cd cstrike/media/launch_upmenu1.wav
 278300:063423d3574825aa3b8d9c3c44d726f4 cstrike/media/pb_ui_select.wav
 26386:20c7f1b1468bcefd43f72de9775debce cstrike/media/rounddraw.wav
-3744576:5b8a5f227f03e664543a46cae6c9af15 cstrike/models/animpack/female.mdl
-3053036:e48179205150d84010561972c1f054d2 cstrike/models/animpack/male.mdl
+3816160:a1c54a55e75345c05f1c5c564074e126 cstrike/models/animpack/female.mdl
+3111020:d387454d83a8ecb9d4414c347e496264 cstrike/models/animpack/male.mdl
 495908:8bda305710f19f4c031f7b2faf1427e5 cstrike/models/arms/v_acid.mdl
 100144:5ac1b19d21f91bd441a2d6bd33f5b791 cstrike/models/arms/v_acid.wgt
 386248:6ceb0a8a620dc135219ca849b5c13d5c cstrike/models/arms/v_bella.mdl
@@ -798,6 +798,7 @@
 21674:83fcdb5bdfcdd84a6b2788d959ddfab7 cstrike/sound/weapons/WM_BallisticKnife_B_Hit_Human.wav
 17148:9fa37c232c460d5dfc61906877cef2b4 cstrike/sound/weapons/WM_BallisticKnife_Graze.wav
 40076:fde5260e4a01bc718f90d001234a893b cstrike/sound/weapons/WM_BallisticKnife_Reload.wav
+64824:21af15efae21e8e06efc7a2105c19dd9 cstrike/sound/weapons/WM_Saiga_Fire.wav
 45882:39f549d58606811bbbca732b37618897 cstrike/sound/weapons/wm_death_scythe_attack.wav
 79806:0a2167f8d3ef810ce4576677155d9b5f cstrike/sound/weapons/wm_death_scythe_attack_secondary.wav
 48768:0f6241a927f884dba649bf4a7d545966 cstrike/sound/weapons/wm_death_scythe_change.wav
