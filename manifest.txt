@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-2997008:5d968b3f1d0aaa5d1fbca206cde4a0ee cstrike/arm64-v8a/libclient.so
-988848:8181881fad9380fa2b0f1afbb8b57522 cstrike/arm64-v8a/libmenu.so
-4535944:51b77e501267aa1848bd3f79169eb22a cstrike/arm64-v8a/libserver.so
-2089924:fb6d0acec60d751090d57b2860aafbcd cstrike/armeabi-v7a/libclient.so
-628616:e575a9187c0bda94003474e08eb947cb cstrike/armeabi-v7a/libmenu.so
-2830908:ffcd4dcfd66067208a8b0a32780d1e2e cstrike/armeabi-v7a/libserver.so
+3038136:f1a485eb2548a454983e11d17d8b5651 cstrike/arm64-v8a/libclient.so
+980656:fa681f624cd39cb3d248af03472a4a39 cstrike/arm64-v8a/libmenu.so
+4573096:1807446cc45e5b1a0de694cd2b6cc91b cstrike/arm64-v8a/libserver.so
+2102308:7362be32ea6bf10ddefa8b36a126bf00 cstrike/armeabi-v7a/libclient.so
+628616:aafe39316ff7959a7f0cc7fd73c9ac92 cstrike/armeabi-v7a/libmenu.so
+2847472:4d872f4cbbb51ef782dc808f95c5b872 cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -577,6 +577,8 @@
 6717:df6d45bc691bacf63451200603c8e25f cstrike/gfx/vgui/wpn_icon/weapon_mp7.png
 8761:3edb5aa8ab09692f632606aa1ae5e79b cstrike/gfx/vgui/wpn_icon/weapon_p90.png
 427628:c2f4af757ff285845a70883eca3d069e cstrike/gfx/vgui/wpn_icon/weapon_saiga12.png
+85614:666c84a3c2bef301d5f27a8ed31e4256 cstrike/gfx/vgui/wpn_icon/weapon_saiga12_gold.png
+78790:797750db73e70e0f7842e6f4227a3542 cstrike/gfx/vgui/wpn_icon/weapon_saiga12_silver.png
 10153:017d394485f95fb8d1453b73863aedf3 cstrike/gfx/vgui/wpn_icon/weapon_sf_shotgun.png
 3992:a54113771300e0c6ce0caedd088333c4 cstrike/gfx/vgui/wpn_icon/weapon_special.png
 7263:b31d3fd0cd61f55225dca4fd0807c158 cstrike/gfx/vgui/wpn_icon/weapon_ssg69.png
@@ -748,7 +750,7 @@
 422772:6cfdc007a3f991717919b93f534e0f15 cstrike/models/v_miniaxe.mdl
 598956:462dffb9ed9e94a6434313d16195ecce cstrike/models/v_mp7.mdl
 664748:70df28813d696d2d1ce5207fdc0fdb3f cstrike/models/v_p90.mdl
-681540:6386705c4dcf37963b91edde0eae87ec cstrike/models/v_saiga12.mdl
+1030052:e5b8d6491831ee773fb1b0ab09b90cf3 cstrike/models/v_saiga12.mdl
 959820:b7651b58e371e1bf41bae15478d711d3 cstrike/models/v_sf_shotgun.mdl
 448364:92d536fc71471efea24236761313a542 cstrike/models/v_shark_knife.mdl
 86200:fa096edbc967e1fce383bad0722aff54 cstrike/models/v_shark_knife.wgt
@@ -817,8 +819,8 @@
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-2848216:73cfdb9379c6b91c86e9ac626cac33e1 engine/arm64-v8a/libxash.so
-1928448:3e3dc67d273404c64baee849685bdfe0 engine/armeabi-v7a/libxash.so
+2852312:269f7544ebf01bdf68dfb638fdfd20bd engine/arm64-v8a/libxash.so
+1928448:a764d3216df279ebecbeed3d458f43a7 engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
