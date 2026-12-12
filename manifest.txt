@@ -329,6 +329,8 @@
 7440:a22871db6ff00dc8e5d6ba761e724b73 cstrike/gfx/vgui/death/d_null.png
 42637:cfa5fe94a48608e5a4c9ffd7aa33081b cstrike/gfx/vgui/death/d_p90.png
 52895:a112f64b3c49d4fb61e49decee321707 cstrike/gfx/vgui/death/d_saiga12.png
+52895:a112f64b3c49d4fb61e49decee321707 cstrike/gfx/vgui/death/d_saiga12_gold.png
+52895:a112f64b3c49d4fb61e49decee321707 cstrike/gfx/vgui/death/d_saiga12_silver.png
 41772:fc6543ba32c1ac62b19d13c61b0d0adf cstrike/gfx/vgui/death/d_sf_shotgun.png
 51638:183f3767076e396bea3db1eacdafdc01 cstrike/gfx/vgui/death/d_ssg69.png
 7440:b2abecba6746cc7508d7a6db8fad72ef cstrike/gfx/vgui/death/d_worldspawn.png
