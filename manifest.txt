@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-3067032:0827f411bc66bce0414507c12f27ec18 cstrike/arm64-v8a/libclient.so
+3067032:a16785a3345c4ce47514a3596a04c2d1 cstrike/arm64-v8a/libclient.so
 992944:82edc2f7c59dcc1ea9178e5a5e280f77 cstrike/arm64-v8a/libmenu.so
-4631216:64e0e1dc95659b696cb626ade4fb3b3b cstrike/arm64-v8a/libserver.so
-2127012:4e34495d08a6a962b4c2ea73705e5d00 cstrike/armeabi-v7a/libclient.so
+4631216:4fedf025697d16114b591ada50fbd975 cstrike/arm64-v8a/libserver.so
+2127012:9a08d360a7caa04c6eb17aa73fe3ab72 cstrike/armeabi-v7a/libclient.so
 632712:00d31bbe9f89999d4954d00b13bab259 cstrike/armeabi-v7a/libmenu.so
-2897256:ade48bc436d1770bdd28bf6b82253d48 cstrike/armeabi-v7a/libserver.so
+2897256:6c0d1c270d7db964fce27493a96cac4b cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -295,7 +295,7 @@
 46566:0a016fba224c1e845d66bb9581ae4012 cstrike/gfx/vgui/death/d_arabian_sword.png
 46566:0a016fba224c1e845d66bb9581ae4012 cstrike/gfx/vgui/death/d_arabian_sword_beach.png
 50216:8e23929eb3e3e54d22d0c6208510d0a8 cstrike/gfx/vgui/death/d_as50.png
-74289:f0cebc74640446c126b6a54b02c11aca cstrike/gfx/vgui/death/d_awp_vermilion_bird.png
+74289:f0cebc74640446c126b6a54b02c11aca cstrike/gfx/vgui/death/d_awp_vermilionbird.png
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_knife.png
 40426:05d3e275ddb08c96cf79cc7a64990121 cstrike/gfx/vgui/death/d_ballistic_thrown.png
 41850:7b35dd3d0f1da956c123298aa3470cbc cstrike/gfx/vgui/death/d_butterfly.png
