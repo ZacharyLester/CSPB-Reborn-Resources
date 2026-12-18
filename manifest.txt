@@ -5,10 +5,10 @@
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
 3067032:a16785a3345c4ce47514a3596a04c2d1 cstrike/arm64-v8a/libclient.so
 992944:82edc2f7c59dcc1ea9178e5a5e280f77 cstrike/arm64-v8a/libmenu.so
-4631216:4fedf025697d16114b591ada50fbd975 cstrike/arm64-v8a/libserver.so
+4631216:10e6d3a1c0760e136023c55ed794a273 cstrike/arm64-v8a/libserver.so
 2127012:9a08d360a7caa04c6eb17aa73fe3ab72 cstrike/armeabi-v7a/libclient.so
 632712:00d31bbe9f89999d4954d00b13bab259 cstrike/armeabi-v7a/libmenu.so
-2897256:6c0d1c270d7db964fce27493a96cac4b cstrike/armeabi-v7a/libserver.so
+2897256:4f58558a99a3d42237a2c9c63c9804c2 cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -857,6 +857,10 @@
 3294:992def16b1dab98d35b76a2a1c1a7c5c cstrike/sprites/blood.spr
 1362:1997d9cad50118ef6799b3cff3798220 cstrike/sprites/blooddrop.spr
 656370:d041df73782fd0531dc7811ca0defd75 cstrike/sprites/bloodspray.spr
+37754:c18acb8b4d8190565244766cf4ff950b cstrike/sprites/muzzle/black_tortoise.spr
+90890:2aadaf19e99819b82ab508ab3a59fbb2 cstrike/sprites/muzzle/m4_azuredragon.spr
+90890:2b46b675f2048320e34eebaf49f38409 cstrike/sprites/muzzle/vermilion_bird.spr
+74698:1e2bc504b713f4b0e7af3442a86ede4c cstrike/sprites/muzzle/white_tiger.spr
 21626:8f26f8dcc92389118ea3272c0ed81e60 cstrike/sprites/muzzleflash1.spr
 37754:9ebf18096d0c7044d69245d6ca2315d8 cstrike/sprites/muzzleflash_silencer.spr
 43:c436559cf4f96a9e61eb79c6d8742e12 cstrike/steam.inf
