@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-3067032:a16785a3345c4ce47514a3596a04c2d1 cstrike/arm64-v8a/libclient.so
+3099800:c5a108455227e3b089e5ff1bf6d01e43 cstrike/arm64-v8a/libclient.so
 992944:82edc2f7c59dcc1ea9178e5a5e280f77 cstrike/arm64-v8a/libmenu.so
-4631216:10e6d3a1c0760e136023c55ed794a273 cstrike/arm64-v8a/libserver.so
-2127012:9a08d360a7caa04c6eb17aa73fe3ab72 cstrike/armeabi-v7a/libclient.so
+5213096:c015a6dc88dd228432d7f3aa06c3ddf1 cstrike/arm64-v8a/libserver.so
+2147492:d5be4794aa2c5eace6f924b9be79a503 cstrike/armeabi-v7a/libclient.so
 632712:00d31bbe9f89999d4954d00b13bab259 cstrike/armeabi-v7a/libmenu.so
-2897256:4f58558a99a3d42237a2c9c63c9804c2 cstrike/armeabi-v7a/libserver.so
+3352056:a2ec9dc8e3e4e6656d918b3a1aae7d5a cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -802,6 +802,8 @@
 438:6bd0ff20883af5dd042831b3e1343649 cstrike/resource/ui/touch.xml
 515:af18c2742c076bf7c8af30cf3289a6c9 cstrike/resource/ui/video.xml
 2772:0ce67102c9e57758a9ff8dd4acb50ab7 cstrike/settings.scr
+12694:33ee1578f082db63f2f590ca210f419e cstrike/sound/items/weapondrop1.wav
+6066:08dd12f2b96d51a8e76b3968b009bcee cstrike/sound/items/weapondrop2.wav
 12145:f9968cae6f20b6c4c53f1df164c47fc2 cstrike/sound/materials.txt
 3232:43ab95a641dec43c0ccdb790b29052c4 cstrike/sound/sentences.txt
 68036:38142bd4370450f8af0d53c853a628da cstrike/sound/weapons/WM_AKS74U_Fire.wav
@@ -857,7 +859,7 @@
 3294:992def16b1dab98d35b76a2a1c1a7c5c cstrike/sprites/blood.spr
 1362:1997d9cad50118ef6799b3cff3798220 cstrike/sprites/blooddrop.spr
 656370:d041df73782fd0531dc7811ca0defd75 cstrike/sprites/bloodspray.spr
-37754:c18acb8b4d8190565244766cf4ff950b cstrike/sprites/muzzle/black_tortoise.spr
+90890:200e03efee1637e1692371b9fea87993 cstrike/sprites/muzzle/black_tortoise.spr
 90890:2aadaf19e99819b82ab508ab3a59fbb2 cstrike/sprites/muzzle/m4_azuredragon.spr
 90890:2b46b675f2048320e34eebaf49f38409 cstrike/sprites/muzzle/vermilion_bird.spr
 74698:1e2bc504b713f4b0e7af3442a86ede4c cstrike/sprites/muzzle/white_tiger.spr
@@ -868,8 +870,8 @@
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-2856408:37794c2ae17b4b6273034d92d97bac37 engine/arm64-v8a/libxash.so
-1932544:4057771e8920d0d83eb82fb8a561db78 engine/armeabi-v7a/libxash.so
+2880984:c0ccfb29051ccff57334cb9f1ea94d5c engine/arm64-v8a/libxash.so
+1932544:2506c73d704b566a9be9e82523e55411 engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
