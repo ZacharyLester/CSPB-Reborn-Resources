@@ -32,7 +32,7 @@
 		<!-- game mode -->
 		<label text="Mode" x="8" y="352" w="80" h="24" align="left" charsize="small" color="${c-dim}" visible-if="cvar:lobby_ishost"/>
 		<spin tag="mode" options="Bomb Mission / Elimination,Team Deathmatch,Team Deathmatch Sniper,Team Deathmatch Shotgun,Team Deathmatch Knife"
-		      x="90" y="348" w="682" h="28" charsize="small" visible-if="cvar:lobby_ishost"/>
+		      x="90" y="348" w="682" h="28" charsize="small" visible-if="cvar:lobby_ishost" onchange="call:lobby.mode"/>
 
 		<!-- map selection -->
 		<lobby-maps tag="maps" x="8" y="388" w="380" h="210" charsize="small" visible-if="cvar:lobby_ishost"/>
@@ -44,6 +44,26 @@
 		<label text="Title" x="400" y="432" w="120" h="24" align="left" charsize="small" color="${c-dim}" visible-if="cvar:lobby_ishost"/>
 		<field cvar="hostname" max-length="32" immediate="true" onchange="call:lobby.rename"
 		       x="524" y="428" w="248" h="28" charsize="small" visible-if="cvar:lobby_ishost"/>
+
+		<!-- match limits: casual = max rounds, team deathmatch = max kills, both have a time limit (0 = no limit) -->
+		<label text="Max Rounds" x="400" y="472" w="120" h="24" align="left" charsize="small" color="${c-dim}"
+		       visible-if="cvar:lobby_ishost,cvar:lobby_modeidx=0"/>
+		<field cvar="lobby_maxrounds" default="12" max-length="2" numbers-only="true" immediate="true"
+		       x="524" y="468" w="100" h="28" charsize="small" visible-if="cvar:lobby_ishost,cvar:lobby_modeidx=0"/>
+
+		<label text="Max Kills" x="400" y="472" w="120" h="24" align="left" charsize="small" color="${c-dim}"
+		       visible-if="cvar:lobby_ishost,!cvar:lobby_modeidx=0"/>
+		<field cvar="lobby_maxkills" default="150" max-length="4" numbers-only="true" immediate="true"
+		       x="524" y="468" w="100" h="28" charsize="small" visible-if="cvar:lobby_ishost,!cvar:lobby_modeidx=0"/>
+
+		<label text="Time (min)" x="400" y="512" w="120" h="24" align="left" charsize="small" color="${c-dim}" visible-if="cvar:lobby_ishost"/>
+		<field cvar="lobby_time" default="0" max-length="3" numbers-only="true" immediate="true"
+		       x="524" y="508" w="100" h="28" charsize="small" visible-if="cvar:lobby_ishost"/>
+		<label text="0 = no limit" x="632" y="512" w="140" h="24" align="left" charsize="small" color="${c-dim}" visible-if="cvar:lobby_ishost"/>
+
+		<!-- casual only: switch the teams after half of the rounds -->
+		<checkbox cvar="lobby_halftime" default="1" text="Half time (switch sides)" x="400" y="548"
+		          visible-if="cvar:lobby_ishost,cvar:lobby_modeidx=0"/>
 
 		<!-- actions -->
 		<tile align="center" text="START GAME" x="8" y="604" w="250" h="44" fill="${c-accent}" hover-fill="${c-hover}"
