@@ -1,0 +1,403 @@
+{
+"classname" "worldspawn"
+"skyname" "des"
+"mapversion" "220"
+"wad" "xeno.wad"
+"_generator" "J.A.C.K. 1.1.3773 Freeware (vpHalfLife)"
+"_compiler" "^1P2ST ^3v0.98^7 beta (Jun 29 2019)"
+}
+{
+"classname" "info_player_deathmatch"
+"angles" "0 0 0"
+"origin" "-32 0 3552"
+}
+{
+"classname" "info_player_start"
+"angles" "0 0 0"
+"origin" "32 0 3552"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1806 -1283 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1827 -1307 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1827 -1307 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1795 -1300 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1787 -1299 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1771 -1303 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1733 -1297 242"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1671 -1236 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1649 -1208 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1633 -1170 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1636 -1128 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1664 -1103 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1706 -1088 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1739 -1110 237"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1763 -1142 237"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1776 -1181 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1741 -1204 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1699 -1222 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1647 -1240 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1608 -1250 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1570 -1241 242"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1544 -1208 242"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1518 -1173 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1491 -1136 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1471 -1102 241"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1505 -1078 240"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1548 -1058 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1577 -1037 239"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1610 -1022 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1646 -1048 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-1666 -1080 238"
+"angles" "0 8 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1188 1759 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1188 1759 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1188 1759 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1247 1721 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1285 1710 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1321 1700 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1355 1681 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1385 1659 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1406 1634 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1443 1622 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1481 1610 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1484 1609 369"
+"angles" "0 -62 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1462 1561 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1459 1556 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1437 1523 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1427 1506 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1427 1506 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1429 1451 371"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1337 1449 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1314 1458 371"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1285 1458 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1247 1473 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1213 1488 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1213 1487 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1212 1477 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1211 1472 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1156 1450 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1115 1459 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1078 1463 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1039 1477 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "1003 1488 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "961 1515 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "937 1546 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "895 1550 369"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "858 1536 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "839 1503 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "825 1463 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "818 1405 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "822 1365 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "832 1328 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "858 1305 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "897 1312 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "928 1338 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "947 1373 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "968 1403 368"
+"angles" "0 -158 0"
+}
+{
+"classname" "info_player_start"
+"origin" "982 1417 368"
+"angles" "0 -158 0"
+}

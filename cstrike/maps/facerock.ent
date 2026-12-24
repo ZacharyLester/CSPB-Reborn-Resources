@@ -1,0 +1,258 @@
+{
+"classname" "worldspawn"
+"skyname" "des"
+"mapversion" "220"
+"wad" "xeno.wad"
+"_generator" "J.A.C.K. 1.1.3773 Freeware (vpHalfLife)"
+"_compiler" "^1P2ST ^3v0.98^7 beta (Jun 29 2019)"
+}
+{
+"classname" "info_player_deathmatch"
+"angles" "0 0 0"
+"origin" "-32 0 3552"
+}
+{
+"classname" "info_player_start"
+"angles" "0 0 0"
+"origin" "32 0 3552"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1312 1067 328"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1313 1106 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1313 1113 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1315 1139 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1307 1180 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1302 1188 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1332 1197 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1350 1212 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1333 1219 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1299 1226 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1257 1226 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1217 1217 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1214 1176 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1212 1149 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1203 1156 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1186 1189 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1156 1205 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1117 1214 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1089 1227 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1054 1229 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "992 1230 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "953 1231 326"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "913 1231 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "876 1232 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "844 1232 327"
+"angles" "0 134 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1237 -1169 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1227 -1131 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1212 -1095 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1175 -1082 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1140 -1070 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1100 -1062 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1064 -1056 247"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1066 -1014 247"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1082 -981 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1104 -946 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1154 -968 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1188 -989 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1221 -1015 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1204 -1043 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1167 -1021 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1155 -983 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1160 -943 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1174 -906 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1171 -862 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1161 -821 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1141 -787 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1153 -752 244"
+"angles" "0 73 0"
+}
+{
+"classname" "info_player_start"
+"origin" "-1164 -716 244"
+"angles" "0 73 0"
+}
