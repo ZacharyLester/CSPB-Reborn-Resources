@@ -529,6 +529,8 @@
 6754:b6b80823bb04575e317d947e8357f0d7 cstrike/maps/burning_hall.ent
 48639:d80cf104b2272e5be1850adc20aaba13 cstrike/maps/burning_hall.nav
 1513688:c21785618e2f037230cc4c9afb9e634b cstrike/maps/burning_hall.wmesh
+1359684:211aaae4d5b468edc8250e9d453607e7 cstrike/maps/lobby.bsp
+196971:211c3194f07ce2a805984447e5fb0411 cstrike/maps/lobby.nav
 313180:b3756da3a8f896cde47d7c056992cac6 cstrike/media/PB_15Ver_Error.wav
 74156:feabe2d6258e053e494d149f5fa4369e cstrike/media/PB_15ver_Equip_on.wav
 35:bedf6f9e5d5d05bbe144479fd5cf4fef cstrike/media/StartupVids.txt
