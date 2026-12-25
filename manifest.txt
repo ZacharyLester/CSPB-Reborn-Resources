@@ -1148,8 +1148,8 @@
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-3102240:db59d0fa8e37fea9c4e8279d1147b62a engine/arm64-v8a/libxash.so
-2805048:e1de4a7e734ef844f23e16883cbf0341 engine/armeabi-v7a/libxash.so
+3122720:7053972df7d3bdd3b55af614ee1497f6 engine/arm64-v8a/libxash.so
+2809144:53399ee70ffd4e2155f349d6975dd0c9 engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
