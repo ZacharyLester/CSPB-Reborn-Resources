@@ -12,7 +12,7 @@
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
-20609500:16c5328724dcd5ce2332b1ef0ec44ee3 cstrike/cs_models.pak
+19981608:dba02e4326f9a2e801363aa3b1c963ac cstrike/cs_models.pak
 1112684:7d255853502e210fc839f30cc8ae6f41 cstrike/decals.wad
 12532:c4db857c01050da289463f29e7a2b114 cstrike/delta.lst
 88:d38c76d46e215023f26f4c849a814937 cstrike/downloaded/apkreq.txt
