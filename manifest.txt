@@ -12,7 +12,6 @@
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
-87:25ca9c3ff97550a141f3f83fa35fb43b cstrike/custom/maps.lst
 1112684:7d255853502e210fc839f30cc8ae6f41 cstrike/decals.wad
 12532:c4db857c01050da289463f29e7a2b114 cstrike/delta.lst
 88:d38c76d46e215023f26f4c849a814937 cstrike/downloaded/apkreq.txt
@@ -544,6 +543,7 @@
 37914096:26ea1d1063216c0193f56d3bfa54be43 cstrike/halflife.wad
 354:1dadc43cb13c0e3faf12185034afeb9a cstrike/liblist.gam
 183:e9f7229267fdbe08e1224dc4b3db46e6 cstrike/mapcycle.txt
+87:25ca9c3ff97550a141f3f83fa35fb43b cstrike/maps.lst
 4052:e76cf70ac830a0af778ae3e6c003df54 cstrike/maps/burning_hall.bsp
 3338:33f3173f931152e01e59d1144c09c82f cstrike/maps/burning_hall.ent
 48639:d80cf104b2272e5be1850adc20aaba13 cstrike/maps/burning_hall.nav
