@@ -8,16 +8,6 @@
 }
 {
 "classname" "info_player_deathmatch"
-"angles" "0 0 0"
-"origin" "-32 0 3552"
-}
-{
-"classname" "info_player_start"
-"angles" "0 0 0"
-"origin" "32 0 3552"
-}
-{
-"classname" "info_player_deathmatch"
 "origin" "1312 1067 328"
 "angles" "0 134 0"
 }
