@@ -49,6 +49,12 @@
 262188:84d8bb8b68ec5384e44840dc90d6d9ef cstrike/gfx/env/Deslf.tga
 262188:aa3dd9f58c0d383beecb88e2b3c5f039 cstrike/gfx/env/Desrt.tga
 262188:05998354a1d990e21236a11f970c4fa1 cstrike/gfx/env/Desup.tga
+196626:5fe2aee5390f7757e2cd25807da8ee2e cstrike/gfx/env/citybk.tga
+196626:0f605b6174a73584d0b7f6220a16b2a8 cstrike/gfx/env/citydn.tga
+196626:ab3bde19d92daed593ce09cc0e7031b7 cstrike/gfx/env/cityft.tga
+196626:8805999b65b0760309f1e9ab8e3bc575 cstrike/gfx/env/citylf.tga
+196626:ef1a65cc6e12c5b6657e8443b0b63959 cstrike/gfx/env/cityrt.tga
+196626:8b3e57591aa323a217052bcff9d73190 cstrike/gfx/env/cityup.tga
 196652:c0ec7f7ee819ce30aa06a06bc1c449b5 cstrike/gfx/env/desertbk.tga
 196652:9f2e0767b058572bf9652fc2f34a51fe cstrike/gfx/env/desertdn.tga
 196652:ce93d5ef627f9cc8357e5cd742cc7412 cstrike/gfx/env/desertft.tga
