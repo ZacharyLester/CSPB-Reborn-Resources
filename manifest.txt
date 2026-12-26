@@ -3,12 +3,12 @@
 11638:37b4e4a9fd476f85cbbbca25b1a0e6e6 cstrike/BotCampaignProfile.db
 17283:18e123c36587658c89fb0ba041271aea cstrike/BotChatter.db
 9197:ecc766cafadf4d46c40a2af056e63245 cstrike/BotProfile.db
-3144864:3b186615c3ac0cf7a9ca1a04d35107f0 cstrike/arm64-v8a/libclient.so
+3140768:16896b76cb0f1661019a64ddc66640d8 cstrike/arm64-v8a/libclient.so
 992944:077c52221e9445dd4b3c568a602dddc3 cstrike/arm64-v8a/libmenu.so
-5360752:a1c2bb04db1a6d76fd51f34b123a848e cstrike/arm64-v8a/libserver.so
-2458796:b4fb062f2d2fffb5ca4582ac7e5e24df cstrike/armeabi-v7a/libclient.so
+5344432:c805bda13fc6825c76a66f2d6e388959 cstrike/arm64-v8a/libserver.so
+2458796:1e955c808586712f12c15daff25b57ba cstrike/armeabi-v7a/libclient.so
 632712:a562ce8bdfa68925cf40cfee92bd0799 cstrike/armeabi-v7a/libmenu.so
-3991164:4d63a61e830f47915f876dd7fc40cd0b cstrike/armeabi-v7a/libserver.so
+3999388:cc89d6a60a5c6c4e0734edb61d948a26 cstrike/armeabi-v7a/libserver.so
 2108:c299d179793d5e0c0a6ff42634221b50 cstrike/autobuy.txt
 1490:cdceb3dbe587f503676381d90966e617 cstrike/buffer.dat
 8597:6f4630b439a21c452be68c2c254a9f60 cstrike/commandmenu.txt
@@ -760,7 +760,7 @@
 198076:26af01c78475423cc7ad9250dfc90770 cstrike/models/v_butterfly_lod.mdl
 456860:d4c664facad0c1a8e4617088344ae9fd cstrike/models/v_c4.mdl
 187804:cff76446db806ee0ee102350c3185041 cstrike/models/v_c4_lod.mdl
-54360:af406d621bd90f20f2bbdb0d983acd7b cstrike/models/v_centered.mdl
+52580:0b16dbb16b4f6f348e03bed4780f1996 cstrike/models/v_centered.mdl
 820232:38aa3b85bbbdf29b66d23f33d057b3a5 cstrike/models/v_cheytac_m200.mdl
 297992:884162ad83690c92cfb08bc304566822 cstrike/models/v_cheytac_m200_lod.mdl
 442460:2eb9f15712e456c244b79cb99dcae3ee cstrike/models/v_colt_python.mdl
@@ -1234,8 +1234,8 @@
 25390:51f44818bdc59a6d5d565e30b68c266d cstrike/titles.txt
 2405:0bd3df50669b709c3c2fd8f0bc317074 cstrike/user.scr
 58:d1c05844406ff686231d5f76c8a27d7b cstrike/xashcomm.lst
-3098160:7e02e0a3b778ee40c690005b36bba70b engine/arm64-v8a/libxash.so
-2813256:dfe2726f7499b8ce963ff65260e70a62 engine/armeabi-v7a/libxash.so
+3106352:fc841f9d00b5536806f7c3106d613a6c engine/arm64-v8a/libxash.so
+2813256:d96ed41a7bd700e21854d1298c69138d engine/armeabi-v7a/libxash.so
 1300:d2abc9a3fd1edb8717b0b30db36c72d6 valve/1024_textscheme.txt
 1312:af3ad3bfa791c73f4530635fa23be58b valve/1152_textscheme.txt
 1300:8c33a7c9a2a8c337efea6adb3eda02d0 valve/1280_textscheme.txt
